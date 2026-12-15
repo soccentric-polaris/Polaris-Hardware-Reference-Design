@@ -1,0 +1,240 @@
+# soccentric-polaris — EE/ME interface contract (single source of truth for geometry)
+# Product: Polaris rev-A cabinet machine controller: SMARC 2.1 carrier for a production RZ/G2L module.
+# Units mm. Origin = PCB lower-left corner (X right, Y toward the REAR), PCB bottom face Z = 0.
+# The board lies on the BASE PLATE of an aluminium box that mounts flat on the cabinet back panel (wall screws
+# or DIN clips). +Z = toward the LID (operator side). FRONT edge (Y = 0) = IT connectors through the front end
+# plate. REAR edge (Y = 140) = field terminals (double-level headers) through the rear end plate. LEDs, antennas
+# and the service hatch are in the LID.
+# Position conventions (ISS-067): every x/y in this file is the CENTRE of the item's body (connectors, parts,
+# LEDs, holes, antennas). `size: [X, Y]` = body incl. pads. `height` = top of the body above the PCB TOP face.
+# Every `z_center` is measured from the PCB TOP face (z_datum: pcb_top, ISS-019/060).
+# Edge connectors: `overhang` = how far the body front face lies beyond the board edge; the body spans
+# Y = -overhang .. body_d - overhang (front) or Y = 140 + overhang - body_d .. 140 + overhang (rear).
+# Schema 2 (review 2026-12-08): board 190 x 140 (DV-1), every placed item has a size and a height, openings
+# carry a shape and a rule, keep-outs list members/straddle/excluded, the enclosure envelope and the lid/boss
+# stack live here and the ME reads them (ISS-025/036).
+schema_version: 2
+product: Polaris
+revision: A
+z_datum: pcb_top
+board:
+  width: 190.0                  # X (DV-1: was 170; front and rear rows do not fit in 170, ISS-019/021)
+  height: 140.0                 # Y (DV-1: was 130)
+  thickness: 1.6
+  thickness_tol: 0.16
+  layers: 6
+  corner_radius: 2.0
+  component_height_max_top: 20.0         # lid inner face 22.0 above PCB top; >= 1.0 air (ME §D) + margin
+  component_height_max_bottom: 3.0       # 6.0 standoffs to the base plate
+  min_web: 1.5                           # minimum metal between two openings in a plate after clearance (ISS-021)
+  opening_clearance: {machined_metal: 0.30, moulded: 0.50, printed: 0.40}   # per side, = ME §D
+  edge_rules: {outer_copper_from_edge: 0.5, plane_pullback: 1.0}
+mounting_hole_screw: "M3 x 8 ISO 14580 A2 + serrated washer; engagement 8 - 1.6 - 0.6 = 5.8 >= 1.5 x D = 4.5 (ISS-041)"
+mounting_holes:   # M3 x 8 ISO 14580 A2 + serrated washer into PEM SO-M3-6 standoffs pressed into the base plate
+  # H1-H4: plated pads on net GND_CHASSIS (= the metal box). Bonding these to the standoffs is intended: it is
+  # chassis-to-chassis. Logic GND meets GND_CHASSIS only at the one network beside H1 (EE §6.4, ISS-023).
+  # H5/H6: mid-board supports, NON-plated, no copper inside the keep-out, net none (ISS-023).
+  - {ref: H1, x: 4.0,   y: 30.0, drill: 3.2, pad: 6.0, plated: true,  net: GND_CHASSIS, keepout_radius: 4.0}
+  - {ref: H2, x: 186.0, y: 30.0, drill: 3.2, pad: 6.0, plated: true,  net: GND_CHASSIS, keepout_radius: 4.0}
+  - {ref: H3, x: 4.0,   y: 70.0, drill: 3.2, pad: 6.0, plated: true,  net: GND_CHASSIS, keepout_radius: 4.0}
+  - {ref: H4, x: 186.0, y: 70.0, drill: 3.2, pad: 6.0, plated: true,  net: GND_CHASSIS, keepout_radius: 4.0}   # H3/H4 symmetric (ISS-042)
+  - {ref: H5, x: 128.0, y: 96.0, drill: 3.2, pad: 0.0, plated: false, net: none, keepout_radius: 4.0}
+  - {ref: H6, x: 50.0,  y: 90.0, drill: 3.2, pad: 0.0, plated: false, net: none, keepout_radius: 4.0}
+smarc_module:
+  connector:
+    ref: J_SMARC
+    mpn: "Foxconn AS0B821-S78B ⚠ (SMARC 2.1.1 Table 48, 5.0 mm stack)"
+    alternate: "Yamaichi CN113-314-2001 ⚠ (Table 48, 5.0 mm stack)"
+    stack_height: 5.0            # carrier PCB top to module PCB bottom (ISS-002)
+    body_height: 7.8             # connector body above the carrier PCB top, per Table 48 as read by the review ⚠ drawing
+    mated_module_pcb_t: 1.2      # ±0.1 (SMARC module PCB); carrier 1.6 is the connector's SMT board, no mating constraint
+    x: 111.0
+    y: 37.0
+    size: [80.0, 6.0]            # ⚠ footprint body from the connector drawing; lies in front of the module edge (Y < 40)
+    placement_tol: 0.05          # mm, ISS-056
+  module_outline: {x1: 70.0, y1: 40.0, x2: 152.0, y2: 90.0, note: "SMARC 82 x 50; connector (finger) edge at y 40, module extends +Y"}
+  # SMARC 2.1.1 §5.3 Fig. 4 as read by the review: holes 4 / 78 along the 82 mm edge, 6 / 39 from the finger edge ⚠
+  # confirm against the module vendor drawing at phase 1 (check_placement asserts +-0.05 against docs/module.md).
+  module_holes: [{x: 74.0, y: 46.0}, {x: 148.0, y: 46.0}, {x: 74.0, y: 79.0}, {x: 148.0, y: 79.0}]
+  module_hole_drill: 2.7
+  module_hole_pad: 6.0
+  standoffs: {refs: [SO1, SO2, SO3, SO4], mpn: "Würth 9774050243 ⚠ (M2.5 SMD standoff, height = stack_height 5.0)", screw: "M2.5 x 4 ISO 14580 A2"}
+  under_module_max_height: 3.0
+  heat_spreader: {x1: 70.0, y1: 44.0, x2: 152.0, y2: 86.0, top_z_from_pcb_top: 12.2, note: "SMARC 2.1.1 §5.10 standard spreader 82 x 42 x 3, far side 6.0 above the module PCB: 5.0 + 1.2 + 6.0 = 12.2 ⚠ replace with the vendor spreader drawing value (ISS-009)"}
+  module_jtag: {connector: "module vendor JTAG connector ⚠ position from the module drawing", access: "factory-fitted adapter cable from the module connector to J_JTAGB (EE §2); the hatch gives access to J_JTAGB only (ISS-058)"}
+enclosure_reference:
+  concept: "aluminium U-extrusion (base plate + side walls + flanges) + aluminium LID (fins over the SMARC module, boss onto the heat spreader, light pipes, antenna bulkheads, service hatch) + front and rear END PLATES screwed onto the extrusion end faces; 4x M5 wall slots or 2x TS35 DIN clips"
+  base_t: 3.0
+  wall_t: 3.0
+  pcb_bottom_z_above_base: 6.0
+  lid_inner_z_above_pcb_top: 22.0
+  lid_t: 3.0
+  fin: {h: 15.0, t: 2.0, pitch: 6.0, x1: 66.0, x2: 156.0, direction: "along Y"}
+  inner_x: {min: -2.0, max: 192.0}          # board to side wall 2.0 per side
+  end_plate_inner_y: {front: -1.0, rear: 141.0}
+  plate_t: 2.0
+  plate_mount: "end plates sit on the extrusion END FACES (outside); body_len = rear - front inner face"
+  body_len: 142.0
+  flange_w: 12.0
+  envelope: {x_min: -5.0, x_max: 195.0, y_min: -3.0, y_max: 143.0, z_min: -9.0, z_max: 41.6, size: "200.0 x 146.0 x 50.6 (X x Y x Z incl. fins)", size_with_flanges_x: 224.0}
+  thermal_pad: {t: 2.0, material: "soft gap pad >= 3 W/mK ⚠", strain_nominal: 0.30, strain_window_rss: [0.15, 0.50]}
+  boss: {x1: 72.0, y1: 46.0, x2: 150.0, y2: 84.0, h: 8.4, note: "h = lid_in - hs_top - (1 - 0.30) x pad_t = 22.0 - 12.2 - 1.4 (ISS-009/026)"}
+  tolerance_stack: {connector_stack: 0.15, module: 0.10, extrusion: 0.20, rss: 0.27, linear: 0.45}
+  service_hatch: {x1: 14.0, y1: 24.0, x2: 64.0, y2: 48.0, cover_t: 1.5, screws: [{x: 18.0, y: 20.0}, {x: 60.0, y: 20.0}, {x: 18.0, y: 52.0}, {x: 60.0, y: 52.0}], screw: "M2.5 x 6 captive into 5.0 deep tapped lid bosses: engagement 4.0 >= 3.75 (ISS-041)", note: "IP20 with the cover fitted (ISS-022)"}
+power:
+  internal_dissipation_max_w: {FULL: 24.6, STD: 19.7}   # EE §6.2 line by line
+  logic_input_w_max: 38.8                               # at J_PWR incl. 8.0 W panel supply
+  io_supply_a_max: 4.92
+  enclosure_conductance_min_w_per_k: 0.85               # ME §8, no back-panel credit
+  rating: "-25…+50 °C ambient at full load; up to +60 °C with internal dissipation <= 16 W"
+  label: "LOGIC 18–32 V ⎓ 2.2 A / I/O 24 V ⎓ 5 A; −25…+50 °C (+60 °C derated); IP20 with all plugs and the hatch cover fitted"
+terminals:   # REAR edge Y = 140. Double-level right-angle pluggable headers (one body, two levels, plugs insert along +Y).
+  rule: "window = body_w + 2 x 0.30 by height + 2 x 0.30 from z -0.30; level pitch and body from the vendor drawing ⚠"
+  rear:
+    - {ref: J_DIDO, x: 21.6,   body_w: 39.2, body_d: 12.0, overhang: 1.0, height: 16.6, pitch: 3.5, mpn: "Phoenix MCDN 1,5/10-G1-3,5 class double-level ⚠", domain: field,
+       levels: [{level: lower, z_center: 4.6, pins: [DI1, DI2, DI3, DI4, DI5, DI6, DI7, DI8, DI_COM, FE], label: "DI 1-8 (24 V Type 1/3)"},
+                {level: upper, z_center: 12.1, pins: [DO1, DO2, DO3, DO4, DO5, DO6, DO7, DO8, 24V_IO, "0V_IO"], label: "DO 1-8 (24 V 0.5 A) + I/O SUPPLY 24 V 5 A"}],
+       plug: {w: 39.2, h: 16.6, d: 15.0}}
+    - {ref: J_IOL,  x: 55.9,   body_w: 25.2, body_d: 12.0, overhang: 1.0, height: 16.6, pitch: 3.5, mpn: "Phoenix MCDN 1,5/6-G1-3,5 class double-level ⚠, coded plugs per port pair", domain: field,
+       levels: [{level: lower, z_center: 4.6, pins: [L+1, CQ1, L-1, L+2, CQ2, L-2], label: "IO-LINK 1-2 (class A)"},
+                {level: upper, z_center: 12.1, pins: [L+3, CQ3, L-3, L+4, CQ4, L-4], label: "IO-LINK 3-4 (class A)"}],
+       plug: {w: 25.2, h: 16.6, d: 15.0}}
+    - {ref: J_SAFE, x: 83.2,   body_w: 25.2, body_d: 12.0, overhang: 1.0, height: 8.6, pitch: 3.5, mpn: "Phoenix MC 1,5/6-G-3,5 class ⚠", domain: field,
+       levels: [{level: lower, z_center: 4.3, pins: [S_CH1, S_TP1, S_CH2, S_TP2, S_24V, "S_0V"], label: "SAFETY MONITOR 2-CH (diagnostic only, not a safety function)"}],
+       plug: {w: 25.2, h: 8.6, d: 15.0}}
+    - {ref: J_AIENC, x: 117.5, body_w: 39.2, body_d: 12.0, overhang: 1.0, height: 16.6, pitch: 3.5, mpn: "Phoenix MCDN 1,5/10-G1-3,5 class double-level ⚠", domain: analog,
+       levels: [{level: lower, z_center: 4.6, pins: [AI1_I, AI2_I, AI3_I, AI4_I, AI_COM, AV1, AV2, AV3, AV4, AGND], label: "AI 4x 0-20 mA / 4x ±10 V"},
+                {level: upper, z_center: 12.1, pins: [ENC_A+, ENC_A-, ENC_B+, ENC_B-, ENC_Z+, ENC_Z-, 5V_ENC, GND_ENC, SHLD, NC], label: "ENCODER RS-422"}],
+       plug: {w: 39.2, h: 16.6, d: 15.0}}
+    - {ref: J_PWR,  x: 149.32, body_w: 20.24, body_d: 12.0, overhang: 1.0, height: 12.0, pitch: 5.08, mpn: "Phoenix MSTBA 2,5/3-G-5,08 ⚠", domain: power,
+       levels: [{level: lower, z_center: 5.5, pins: [24V, "0V", FE], label: "24 V LOGIC 18-32 V"}],
+       plug: {w: 20.24, h: 12.0, d: 18.0}}
+    - {ref: J_COM,  x: 174.14, body_w: 25.2, body_d: 12.0, overhang: 1.0, height: 16.6, pitch: 3.5, mpn: "Phoenix MCDN 1,5/6-G1-3,5 class double-level ⚠", domain: iso_comms,
+       levels: [{level: lower, z_center: 4.6, pins: [CAN1_H, CAN1_L, GND_ISO, CAN2_H, CAN2_L, GND_ISO], label: "CAN-FD 1-2 (isolated)"},
+                {level: upper, z_center: 12.1, pins: [RS485_1A, RS485_1B, GND_ISO, RS485_2A, RS485_2B, GND_ISO], label: "RS-485 1-2 (isolated)"}],
+       plug: {w: 25.2, h: 16.6, d: 15.0}}
+edge_connectors:   # FRONT edge Y = 0, right-angle. cutout: rect = body + 2 x 0.30 (machined plate) unless stated.
+  - {ref: J_ETH1,  desc: "GbE0 MDI RJ45 magjack, 1:1, 4 separate LEDs (SMARC DG Table 7 part)", mpn: "Würth 7499111447 ⚠", x: 10.0,   body_w: 16.0, body_d: 21.3, overhang: 2.0, height: 13.5, z_center: 6.75, cutout_shape: rect, cutout_w: 16.6, cutout_h: 14.1, mate: {w: 11.7, h: 8.0, d: 25.0}, label: "ETH1"}
+  - {ref: J_ETH2,  desc: "GbE1 MDI RJ45 magjack (same part)", mpn: "Würth 7499111447 ⚠", x: 28.1,   body_w: 16.0, body_d: 21.3, overhang: 2.0, height: 13.5, z_center: 6.75, cutout_shape: rect, cutout_w: 16.6, cutout_h: 14.1, mate: {w: 11.7, h: 8.0, d: 25.0}, label: "ETH2"}
+  - {ref: J_USBA1, desc: "Dual stacked USB-A 2.0 (USB2517I ports 1-2)", mpn: "Würth 61400826021 ⚠", x: 45.45,  body_w: 14.5, body_d: 14.0, overhang: 1.5, height: 15.6, z_center: 7.8, cutout_shape: rect, cutout_w: 15.1, cutout_h: 16.2, mate: {w: 16.0, h: 8.0, d: 35.0}, label: "USB"}
+  - {ref: J_USBA2, desc: "Single USB-A 2.0 (USB2517I port 3)", mpn: "Würth 614004134726 ⚠", x: 61.8,   body_w: 14.0, body_d: 14.0, overhang: 1.5, height: 7.0, z_center: 3.5, cutout_shape: rect, cutout_w: 14.6, cutout_h: 7.6, mate: {w: 16.0, h: 8.0, d: 35.0}, label: "USB"}
+  - {ref: J_HDMI,  desc: "HDMI-A from ADV7535 (DSI switch path b)", mpn: "Würth 685119134923 ⚠", x: 78.4,   body_w: 15.0, body_d: 11.5, overhang: 1.0, height: 6.0, z_center: 3.0, cutout_shape: rect, cutout_w: 15.6, cutout_h: 6.6, mate: {w: 21.0, h: 11.0, d: 40.0}, label: "HDMI"}
+  - {ref: J_LVDS,  desc: "Display signal harness: dual-link LVDS + USB touch, shielded, locking, 30 pos (SN65DSI84); no power pins (ISS-037)", mpn: "Hirose DF19 30-pos right-angle ⚠ (one orderable PN at phase 2)", x: 99.5,   body_w: 23.0, body_d: 8.0, overhang: 0.5, height: 5.0, z_center: 2.5, cutout_shape: rect, cutout_w: 23.6, cutout_h: 5.6, mate: {w: 25.0, h: 7.0, d: 20.0}, label: "DISPLAY"}
+  - {ref: J_PNL,   desc: "Panel supply harness: 24V_PNL (PTC 1.1 A), 0V, BL_EN, BL_PWM (backlight converter in the panel, ISS-037)", mpn: "Molex Micro-Fit 3.0 4-pos right-angle 43045-0412 ⚠", x: 120.6,  body_w: 15.0, body_d: 12.0, overhang: 0.5, height: 9.9, z_center: 4.95, cutout_shape: rect, cutout_w: 15.6, cutout_h: 10.5, mate: {w: 15.0, h: 10.0, d: 25.0}, label: "PANEL PWR"}
+  - {ref: J_SVC,   desc: "Service USB-C 2.0 UFP -> USB2422 upstream (module USB0 device + FT4232H downstream), CC1/CC2 Rd 5.1 kΩ", mpn: "GCT USB4105-GF-A ⚠", x: 134.7,  body_w: 9.0, body_d: 7.4, overhang: 0.5, height: 3.2, z_center: 1.6, cutout_shape: rect, cutout_w: 9.6, cutout_h: 3.8, mate: {w: 12.35, h: 6.5, d: 30.0}, label: "SERVICE"}
+  - {ref: J_SD,    desc: "microSD push-push with card detect (SMARC SDIO); socket face flush with the plate outer face (ISS-020)", mpn: "Molex 104031-0811 ⚠", x: 148.3,  body_w: 14.0, body_d: 15.2, overhang: 3.0, height: 1.9, z_center: 0.95, cutout_shape: rect, cutout_w: 14.6, cutout_h: 2.5, mate: {w: 11.0, h: 1.0, d: 3.0}, label: "SD"}
+  - {ref: J_232,   desc: "RS-232 DE-9 male DTE (TXD RXD RTS CTS DTR DSR DCD RI via TRS3253E), 4-40 UNC jack screws", mpn: "Amphenol L717SDE09PA4CH4F ⚠ (right-angle, metal shell)", x: 171.45, body_w: 31.0, body_d: 12.5, overhang: 2.5, height: 12.5, z_center: 6.25, cutout_shape: dsub, cutout_w: 19.8, cutout_h: 11.4, screw_pitch: 24.99, screw_hole_d: 3.1, mate: {w: 31.0, h: 13.0, d: 40.0}, label: "RS-232"}
+lid_items:    # board TOP side, seen through the lid. x, y = centre. LEDs: top-view 0603, light pipes Ø2.0 clear PC.
+  light_pipe: {od: 2.0, hole: 2.1, part: "clear PC rod Ø2.0, length from the STEP + 0.2"}
+  leds:
+    - {ref: LED_PWR,  x: 176.0, y: 40.0, color: green, function: "+3V3 carrier present"}
+    - {ref: LED_SYS,  x: 176.0, y: 36.0, color: green, function: "system LED (SMARC GPIO0, manifest gpio-led-system)"}
+    - {ref: LED_RUN,  x: 176.0, y: 32.0, color: blue,  function: "M33 heartbeat (U_EXP P15)"}
+    - {ref: LED_ERR,  x: 176.0, y: 28.0, color: red,   function: "error (U_EXP P16 only; not WDT_TIME_OUT#, ISS-006)"}
+    - {ref: LED_IOL1, x: 176.0, y: 22.0, color: green, function: "IO-Link port 1 (U_EXP2 P13, logic side)"}
+    - {ref: LED_IOL2, x: 172.0, y: 22.0, color: green, function: "IO-Link port 2 (U_EXP2 P14)"}
+    - {ref: LED_IOL3, x: 168.0, y: 22.0, color: green, function: "IO-Link port 3 (U_EXP2 P15)"}
+    - {ref: LED_IOL4, x: 164.0, y: 22.0, color: green, function: "IO-Link port 4 (U_EXP2 P16)"}
+  hatch_items:   # all inside enclosure_reference.service_hatch
+    - {ref: SW_PWR,  x: 20.0, y: 28.0, size: [6.0, 6.0],   height: 2.5, desc: "POWER_BTN# (to GND, module pull-up)"}
+    - {ref: SW_RST,  x: 28.0, y: 28.0, size: [6.0, 6.0],   height: 2.5, desc: "RESET_IN# (to GND)"}
+    - {ref: SW_REC,  x: 36.0, y: 28.0, size: [6.0, 6.0],   height: 2.5, desc: "recovery button, SMARC GPIO6 (manifest gpio-btn-recovery, active low)"}
+    - {ref: SW_BOOT, x: 46.0, y: 28.0, size: [10.2, 6.6], height: 2.5, desc: "4-pos DIP to GND: BOOT_SEL0#, BOOT_SEL1#, BOOT_SEL2#, FORCE_RECOV#"}
+    - {ref: J_JTAGB, x: 24.0, y: 40.0, size: [12.8, 6.0], height: 5.0, desc: "2x5 1.27 mm Arm Cortex header: FT4232H ch C via U_LSJTAG; factory-fitted cable to the module JTAG connector"}
+    - {ref: J_SIM,   x: 55.0, y: 39.5, size: [14.0, 15.0], height: 1.4, desc: "nano-SIM push-push for the M.2 LTE, card detect to U_EXP2 P07", variant: FULL, card_travel: {dir: "-Y", d: 3.0}}
+antennas:   # lid bulkheads, outside the fins and the hatch; pitch >= 25 for the Ø14 wrench (ISS-027)
+  inner_len: 8.0          # bulkhead + U.FL cable bend below the lid inner face
+  cutout_d: 6.4
+  wrench_d: 14.0
+  items:
+    - {ref: ANT1, type: rp_sma, x: 20.0, y: 62.0, use: "Wi-Fi/BT main (U_WIFI)", variant: FULL, std_item: "blank plug"}
+    - {ref: ANT2, type: rp_sma, x: 45.0, y: 62.0, use: "Wi-Fi/BT aux (U_WIFI)", variant: FULL, std_item: "blank plug"}
+    - {ref: ANT3, type: sma,    x: 20.0, y: 87.0, use: "LTE main (J_M2)", variant: FULL, std_item: "blank plug"}
+    - {ref: ANT4, type: sma,    x: 45.0, y: 87.0, use: "LTE div (J_M2)", variant: FULL, std_item: "blank plug"}
+internal_parts:   # contract-critical subset; check_placement.py reports the uncovered count
+  - {ref: J_SMARC, x: 111.0, y: 37.0, size: [80.0, 6.0],  height: 7.8, side: top, desc: "MXM 3.0 314-pin (smarc_module.connector)"}
+  - {ref: SO1, x: 74.0,  y: 46.0, size: [5.0, 5.0], height: 5.0, side: top, desc: "module standoff"}
+  - {ref: SO2, x: 148.0, y: 46.0, size: [5.0, 5.0], height: 5.0, side: top, desc: "module standoff"}
+  - {ref: SO3, x: 74.0,  y: 79.0, size: [5.0, 5.0], height: 5.0, side: top, desc: "module standoff"}
+  - {ref: SO4, x: 148.0, y: 79.0, size: [5.0, 5.0], height: 5.0, side: top, desc: "module standoff"}
+  - {ref: U_HUB7,  x: 80.0,  y: 27.0, size: [9.0, 9.0], height: 0.9, side: top, desc: "USB2517I-JZX"}
+  - {ref: U_HDMI,  x: 92.0,  y: 27.0, size: [6.0, 6.0], height: 1.0, side: top, desc: "ADV7535 ⚠ package"}
+  - {ref: U_MSW,   x: 102.0, y: 27.0, size: [3.5, 9.0], height: 0.8, side: top, desc: "PI3WVR648 MIPI 2:1 switch"}
+  - {ref: U_LVDS,  x: 110.0, y: 27.0, size: [5.0, 5.0], height: 1.0, side: top, desc: "SN65DSI84"}
+  - {ref: U_FT,    x: 124.0, y: 27.0, size: [9.0, 9.0], height: 0.9, side: top, desc: "FT4232HQ (+3V3_SVC)"}
+  - {ref: U_HUB2,  x: 134.0, y: 27.0, size: [4.0, 4.0], height: 0.9, side: top, desc: "USB2422 (+3V3_SVC)"}
+  - {ref: U_EXP,   x: 145.0, y: 27.0, size: [4.0, 4.0], height: 0.8, side: top, desc: "TCA6416A 0x20"}
+  - {ref: U_EXP2,  x: 151.0, y: 27.0, size: [5.0, 5.0], height: 0.8, side: top, desc: "TCA6424A 0x22"}
+  - {ref: U_232,   x: 160.0, y: 18.0, size: [5.0, 5.0], height: 1.0, side: top, desc: "TRS3253E (VL 1.8 V)"}
+  - {ref: U_SUP,   x: 67.0,  y: 36.0, size: [3.0, 3.0], height: 0.8, side: top, desc: "TPS3431 watchdog supervisor (+1V8_AON)"}
+  - {ref: C_RTC,   x: 66.0,  y: 44.0, size: [3.2, 2.5], height: 0.9, side: top, desc: "VDD_RTC supercap"}
+  - {ref: U_EEP,   x: 66.0,  y: 48.0, size: [3.0, 3.0], height: 0.9, side: top, desc: "24AA32A on I2C_PM, 0x57, +1V8_AON"}
+  - {ref: J_CAM,   x: 60.0,  y: 53.0, size: [17.0, 5.0], height: 2.0, side: top, desc: "22-pin 0.5 mm FPC CSI-2 (FULL)", variant: FULL}
+  - {ref: J_EXP,   x: 61.5,  y: 62.0, size: [16.0, 6.0], height: 5.0, side: top, desc: "2x10 1.27 shrouded expansion, 3.3 V levels (EE §9)"}
+  - {ref: J_M2,    x: 11.0,  y: 65.0, size: [5.0, 22.0], height: 4.2, side: top, desc: "M.2 B-key 3042 connector (LTE, FULL)", variant: FULL}
+  - {ref: SO5,     x: 51.0,  y: 65.0, size: [4.0, 4.0], height: 2.5, side: top, desc: "M.2 card standoff M2 (3042)", variant: FULL}
+  - {ref: U_WIFI,  x: 61.0,  y: 77.0, size: [18.0, 18.0], height: 3.0, side: top, desc: "USB Wi-Fi/BT module (Silex SX-USBAC class ⚠) 2x U.FL", variant: FULL}
+  - {ref: U_TPM,   x: 60.0,  y: 90.0, size: [5.0, 5.0], height: 0.9, side: top, desc: "SLB9672 (1.8 V) on SPI0 CS1"}
+  - {ref: J_GATE,  x: 64.0,  y: 96.0, size: [13.0, 5.0], height: 8.5, side: top, desc: "2x5 2.54 drive-interface header (EE §9)"}
+  - {ref: J_AUD,   x: 10.0,  y: 88.0, size: [8.0, 5.0], height: 8.5, side: top, desc: "2x3 2.54 internal audio header (DV-2)"}
+  - {ref: U_CODEC, x: 20.0,  y: 92.0, size: [5.0, 5.0], height: 1.0, side: top, desc: "TLV320AIC3104 (IOVDD 1.8 V)"}
+  - {ref: U_5VM,   x: 159.0, y: 46.0, size: [10.0, 10.0], height: 6.1, side: top, desc: "LMR33640 VDD_IN 5 V + inductor"}
+  - {ref: U_5VC,   x: 172.0, y: 47.0, size: [12.0, 12.0], height: 6.1, side: top, desc: "LM61460 +5V_CAR + inductor"}
+  - {ref: U_3V3,   x: 185.0, y: 46.0, size: [6.0, 6.0], height: 2.0, side: top, desc: "TPS62827 +3V3 + inductor"}
+  - {ref: C_HOLD1, x: 144.5, y: 99.0, size: [13.0, 13.0], height: 20.0, side: top, desc: "1000 µF 50 V hold-up ⚠ Ø12.5"}
+  - {ref: C_HOLD2, x: 144.5, y: 113.0, size: [13.0, 13.0], height: 20.0, side: top, desc: "1000 µF 50 V hold-up"}
+  - {ref: C_HOLD3, x: 160.5, y: 61.0, size: [13.0, 13.0], height: 20.0, side: top, desc: "1000 µF 50 V hold-up"}
+  - {ref: C_HOLD4, x: 174.0, y: 61.0, size: [13.0, 13.0], height: 20.0, side: top, desc: "1000 µF 50 V hold-up"}
+  - {ref: U_EF,    x: 153.0, y: 122.0, size: [5.0, 5.0], height: 1.0, side: top, desc: "TPS1663 eFuse"}
+  - {ref: U_RPP,   x: 146.0, y: 124.0, size: [7.0, 5.0], height: 1.2, side: top, desc: "LM74700-Q1 + N-FET reverse-polarity / reverse-current block"}
+  - {ref: D_PWR1,  x: 154.0, y: 127.0, size: [5.6, 3.9], height: 2.5, side: top, desc: "SMBJ33A input TVS"}
+  - {ref: U_CAN1,  x: 169.0, y: 84.0, size: [12.8, 10.3], height: 2.65, side: top, desc: "ISOW1044 (straddles the iso barrier y 84)"}
+  - {ref: U_CAN2,  x: 183.0, y: 84.0, size: [12.8, 10.3], height: 2.65, side: top, desc: "ISOW1044 (straddles y 84)"}
+  - {ref: U_4851,  x: 161.49, y: 98.0, size: [10.3, 12.8], height: 2.65, side: top, desc: "ADM2587E #1 (straddles the iso barrier x 161.49)"}
+  - {ref: U_4852,  x: 161.49, y: 112.0, size: [10.3, 12.8], height: 2.65, side: top, desc: "ADM2587E #2 (straddles x 161.49)"}
+  - {ref: U_ISOF1, x: 20.0,  y: 104.0, size: [10.3, 10.3], height: 2.65, side: top, desc: "ISO7760 field SPI forward (straddles the field barrier y 104)"}
+  - {ref: U_ISOF2, x: 34.0,  y: 104.0, size: [10.3, 10.3], height: 2.65, side: top, desc: "ISO7730 reversed, field return (straddles y 104)"}
+  - {ref: U_SAFE,  x: 88.0,  y: 104.0, size: [4.9, 6.0], height: 1.75, side: top, desc: "ISO1212 safety inputs (straddles y 104)"}
+  - {ref: Q_IOREV, x: 8.0,   y: 110.0, size: [5.0, 6.0], height: 1.1, side: top, desc: "24V_IO reverse-polarity P-FET"}
+  - {ref: F_IO,    x: 8.0,   y: 117.0, size: [6.1, 2.6], height: 2.5, side: top, desc: "24V_IO fuse 6.3 A T"}
+  - {ref: U_DI,    x: 20.0,  y: 117.0, size: [5.0, 5.0], height: 0.8, side: top, desc: "MAX22190"}
+  - {ref: U_DEC,   x: 30.0,  y: 113.0, size: [5.0, 4.4], height: 1.2, side: top, desc: "SN74LVC138A field CS decoder"}
+  - {ref: U_DO,    x: 42.0,  y: 117.0, size: [7.0, 7.0], height: 0.8, side: top, desc: "MAX14912"}
+  - {ref: U_IOL1,  x: 58.0,  y: 117.0, size: [7.0, 7.0], height: 0.8, side: top, desc: "MAX14819A #1"}
+  - {ref: U_IOL2,  x: 70.0,  y: 117.0, size: [7.0, 7.0], height: 0.8, side: top, desc: "MAX14819A #2"}
+  - {ref: U_TP,    x: 80.0,  y: 116.0, size: [3.0, 3.0], height: 1.0, side: top, desc: "TPS1H000 test-pulse outputs (x2 stacked in layout ⚠)"}
+  - {ref: U_FLD3V3, x: 88.0, y: 116.0, size: [4.0, 4.0], height: 1.0, side: top, desc: "LM5017 field 3.3 V"}
+  - {ref: U_AI,    x: 117.0, y: 114.0, size: [6.0, 6.0], height: 0.9, side: top, desc: "AD4111"}
+  - {ref: U_ENC,   x: 104.0, y: 97.0, size: [5.0, 5.0], height: 1.2, side: top, desc: "LS7366R"}
+  - {ref: U_ENCRX, x: 112.0, y: 97.0, size: [5.0, 5.0], height: 1.75, side: top, desc: "AM26LV32E"}
+heat_sources:
+  - {id: HS_SMARC, part: SMARC module, x: 111.0, y: 65.0, size_x: 82, size_y: 42, top_z_from_pcb_top: 12.2, w_typ: 3.0, w_max: 6.0, interface: "spreader -> 2.0 mm soft gap pad -> lid boss"}
+  - {id: HS_5V,    part: "U_5VM + U_5VC + U_3V3", x: 172.0, y: 47.0, size_x: 36, size_y: 12, top_z_from_pcb_top: 6.1, w_typ: 0.8, w_max: 2.6, interface: "PCB planes -> standoffs -> base"}
+  - {id: HS_DO,    part: U_DO,  x: 42.0, y: 117.0, size_x: 7, size_y: 7, top_z_from_pcb_top: 0.8, w_typ: 0.5, w_max: 2.5, interface: "PCB -> base"}
+  - {id: HS_IOL,   part: "U_IOL1 + U_IOL2", x: 64.0, y: 117.0, size_x: 19, size_y: 7, top_z_from_pcb_top: 0.8, w_typ: 0.5, w_max: 2.0, interface: "PCB -> base"}
+  - {id: HS_M2,    part: "J_M2 LTE card", x: 30.0, y: 65.0, size_x: 42, size_y: 30, top_z_from_pcb_top: 4.2, w_typ: 0.3, w_max: 2.5, variant: FULL, interface: "air + PCB"}
+  - {id: HS_WIFI,  part: U_WIFI, x: 61.0, y: 77.0, size_x: 18, size_y: 18, top_z_from_pcb_top: 3.0, w_typ: 0.3, w_max: 2.0, variant: FULL, interface: "air + PCB"}
+gpio:   # SMARC GPIO0-11, one table (ISS-039). DG §8.1: GPIO0-5 outputs, GPIO6-11 inputs.
+  - {pin: GPIO0,  dir: out, net: LED_SYS,     note: "manifest gpio-led-system, low-Vth FET"}
+  - {pin: GPIO1,  dir: out, net: CAN0_TERM,   note: "manifest gpio-can0-term, photoMOS driver"}
+  - {pin: GPIO2,  dir: out, net: WDT_KICK,    note: "U_SUP WDI"}
+  - {pin: GPIO3,  dir: out, net: EXP_GPIO3,   note: "spare, J_EXP pin 15 via U_LSEXP2"}
+  - {pin: GPIO4,  dir: in,  net: TPM_PIRQ#,   note: "exception to the DG §8.1 recommendation (logged); open-drain, 10 kΩ to +1V8"}
+  - {pin: GPIO5,  dir: out, net: PWM_OUT,     note: "J_GATE + J_EXP via translators"}
+  - {pin: GPIO6,  dir: in,  net: SW_REC#,     note: "manifest gpio-btn-recovery, active low"}
+  - {pin: GPIO7,  dir: in,  net: FIELD_IRQ#,  note: "via U_LSIN"}
+  - {pin: GPIO8,  dir: in,  net: AI_RDY#,     note: "via U_LSIN"}
+  - {pin: GPIO9,  dir: in,  net: ENC_INDEX,   note: "via U_LSIN"}
+  - {pin: GPIO10, dir: in,  net: SAFE_ALARM,  note: "via U_LSIN"}
+  - {pin: GPIO11, dir: in,  net: EXP_INT#,    note: "U_EXP + U_EXP2 open-drain INT#"}
+keepouts:   # members must lie inside, straddle parts cross the boundary, excluded must lie outside. barrier = copper-free band on all layers.
+  - {name: "Field isolated domain (0V_IO: DI, DO, IO-Link, safety monitor)", side: both, shape: rect, x1: 0.0, y1: 104.0, x2: 95.85, y2: 141.0, barrier: 2.0,
+     members: [J_DIDO, J_IOL, J_SAFE, Q_IOREV, F_IO, U_DI, U_DEC, U_DO, U_IOL1, U_IOL2, U_TP, U_FLD3V3], straddle: [U_ISOF1, U_ISOF2, U_SAFE], excluded: [H3, H6, J_AUD, U_CODEC, J_GATE]}
+  - {name: "Isolated comms domain (GND_ISO: CAN-FD x2 + RS-485 x2)", side: both, shape: rect, x1: 161.49, y1: 84.0, x2: 190.0, y2: 141.0, barrier: 2.0,
+     members: [J_COM], straddle: [U_CAN1, U_CAN2, U_4851, U_4852], excluded: [H4, J_PWR, U_EF]}
+  - {name: "Analog quiet zone (AD4111, AI terminals; logic GND)", side: both, shape: rect, x1: 97.85, y1: 104.0, x2: 137.15, y2: 141.0,
+     members: [J_AIENC, U_AI], excluded: [H5, C_HOLD1, C_HOLD2, U_ENC]}
+  - {name: "Under-module zone (parts <= 3.0 mm)", side: top, shape: rect, x1: 70.0, y1: 40.0, x2: 152.0, y2: 90.0, max_height: 3.0,
+     members: [SO1, SO2, SO3, SO4], height_exceptions: [SO1, SO2, SO3, SO4], excluded: [J_SMARC]}
+  - {name: "M.2 card zone (parts <= 1.2 mm under the card)", side: top, shape: rect, x1: 8.0, y1: 50.0, x2: 53.5, y2: 80.0, max_height: 1.2,
+     members: [J_M2, SO5], height_exceptions: [J_M2, SO5], excluded: [H3]}

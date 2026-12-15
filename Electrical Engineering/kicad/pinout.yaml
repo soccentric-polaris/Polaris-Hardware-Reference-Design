@@ -1,0 +1,4145 @@
+product: Polaris
+revision: rev-A
+generated: '2026-12-10'
+connectors:
+  J_PWR:
+    ref: J1
+    description: 24 V DC logic power input 18-32 V, 3-pos 5.08 mm
+    mpn: Phoenix Contact MSTBA 2,5/3-G-5,08
+    footprint: Polaris:J_PWR
+    pins:
+    - pin: '1'
+      net: 24V
+      mpn: Phoenix Contact MSTBA 2,5/3-G-5,08
+      footprint: Polaris:J_PWR
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: Phoenix Contact MSTBA 2,5/3-G-5,08
+      footprint: Polaris:J_PWR
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: FE
+      mpn: Phoenix Contact MSTBA 2,5/3-G-5,08
+      footprint: Polaris:J_PWR
+      variant: ALL
+      dnp: false
+  J_DIDO:
+    ref: J17
+    description: 'Rear double-level terminal: DI 1-8 + DO 1-8 / 24 V I/O supply'
+    mpn: Phoenix Contact MCDN 1,5/10-G1-3,5
+    footprint: Polaris:J_DIDO
+    pins:
+    - pin: '1'
+      net: DI1
+      mpn: Phoenix Contact MCDN 1,5/10-G1-3,5
+      footprint: Polaris:J_DIDO
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: DI2
+      mpn: Phoenix Contact MCDN 1,5/10-G1-3,5
+      footprint: Polaris:J_DIDO
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: DI3
+      mpn: Phoenix Contact MCDN 1,5/10-G1-3,5
+      footprint: Polaris:J_DIDO
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: DI4
+      mpn: Phoenix Contact MCDN 1,5/10-G1-3,5
+      footprint: Polaris:J_DIDO
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: DI5
+      mpn: Phoenix Contact MCDN 1,5/10-G1-3,5
+      footprint: Polaris:J_DIDO
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: DI6
+      mpn: Phoenix Contact MCDN 1,5/10-G1-3,5
+      footprint: Polaris:J_DIDO
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: DI7
+      mpn: Phoenix Contact MCDN 1,5/10-G1-3,5
+      footprint: Polaris:J_DIDO
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: DI8
+      mpn: Phoenix Contact MCDN 1,5/10-G1-3,5
+      footprint: Polaris:J_DIDO
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: 0V_IO
+      mpn: Phoenix Contact MCDN 1,5/10-G1-3,5
+      footprint: Polaris:J_DIDO
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: FE
+      mpn: Phoenix Contact MCDN 1,5/10-G1-3,5
+      footprint: Polaris:J_DIDO
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: DO1
+      mpn: Phoenix Contact MCDN 1,5/10-G1-3,5
+      footprint: Polaris:J_DIDO
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: DO2
+      mpn: Phoenix Contact MCDN 1,5/10-G1-3,5
+      footprint: Polaris:J_DIDO
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: DO3
+      mpn: Phoenix Contact MCDN 1,5/10-G1-3,5
+      footprint: Polaris:J_DIDO
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: DO4
+      mpn: Phoenix Contact MCDN 1,5/10-G1-3,5
+      footprint: Polaris:J_DIDO
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: DO5
+      mpn: Phoenix Contact MCDN 1,5/10-G1-3,5
+      footprint: Polaris:J_DIDO
+      variant: ALL
+      dnp: false
+    - pin: '16'
+      net: DO6
+      mpn: Phoenix Contact MCDN 1,5/10-G1-3,5
+      footprint: Polaris:J_DIDO
+      variant: ALL
+      dnp: false
+    - pin: '17'
+      net: DO7
+      mpn: Phoenix Contact MCDN 1,5/10-G1-3,5
+      footprint: Polaris:J_DIDO
+      variant: ALL
+      dnp: false
+    - pin: '18'
+      net: DO8
+      mpn: Phoenix Contact MCDN 1,5/10-G1-3,5
+      footprint: Polaris:J_DIDO
+      variant: ALL
+      dnp: false
+    - pin: '19'
+      net: 24V_IO
+      mpn: Phoenix Contact MCDN 1,5/10-G1-3,5
+      footprint: Polaris:J_DIDO
+      variant: ALL
+      dnp: false
+    - pin: '20'
+      net: 0V_IO
+      mpn: Phoenix Contact MCDN 1,5/10-G1-3,5
+      footprint: Polaris:J_DIDO
+      variant: ALL
+      dnp: false
+  J_IOL:
+    ref: J18
+    description: IO-Link 1-4 double-level rear terminal, class A
+    mpn: Phoenix Contact MCDN 1,5/6-G1-3,5
+    footprint: Polaris:J_IOL
+    pins:
+    - pin: '1'
+      net: L+1
+      mpn: Phoenix Contact MCDN 1,5/6-G1-3,5
+      footprint: Polaris:J_IOL
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: CQ1
+      mpn: Phoenix Contact MCDN 1,5/6-G1-3,5
+      footprint: Polaris:J_IOL
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: 0V_IO
+      mpn: Phoenix Contact MCDN 1,5/6-G1-3,5
+      footprint: Polaris:J_IOL
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: L+2
+      mpn: Phoenix Contact MCDN 1,5/6-G1-3,5
+      footprint: Polaris:J_IOL
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: CQ2
+      mpn: Phoenix Contact MCDN 1,5/6-G1-3,5
+      footprint: Polaris:J_IOL
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: 0V_IO
+      mpn: Phoenix Contact MCDN 1,5/6-G1-3,5
+      footprint: Polaris:J_IOL
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: L+3
+      mpn: Phoenix Contact MCDN 1,5/6-G1-3,5
+      footprint: Polaris:J_IOL
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: CQ3
+      mpn: Phoenix Contact MCDN 1,5/6-G1-3,5
+      footprint: Polaris:J_IOL
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: 0V_IO
+      mpn: Phoenix Contact MCDN 1,5/6-G1-3,5
+      footprint: Polaris:J_IOL
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: L+4
+      mpn: Phoenix Contact MCDN 1,5/6-G1-3,5
+      footprint: Polaris:J_IOL
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: CQ4
+      mpn: Phoenix Contact MCDN 1,5/6-G1-3,5
+      footprint: Polaris:J_IOL
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: 0V_IO
+      mpn: Phoenix Contact MCDN 1,5/6-G1-3,5
+      footprint: Polaris:J_IOL
+      variant: ALL
+      dnp: false
+  J_SAFE:
+    ref: J19
+    description: 'Safety monitor terminal: 2-ch diagnostic only'
+    mpn: Phoenix Contact MC 1,5/6-G-3,5
+    footprint: Polaris:J_SAFE
+    pins:
+    - pin: '1'
+      net: S_CH1
+      mpn: Phoenix Contact MC 1,5/6-G-3,5
+      footprint: Polaris:J_SAFE
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: S_TP1
+      mpn: Phoenix Contact MC 1,5/6-G-3,5
+      footprint: Polaris:J_SAFE
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: S_CH2
+      mpn: Phoenix Contact MC 1,5/6-G-3,5
+      footprint: Polaris:J_SAFE
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: S_TP2
+      mpn: Phoenix Contact MC 1,5/6-G-3,5
+      footprint: Polaris:J_SAFE
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: 24V_IO_F
+      mpn: Phoenix Contact MC 1,5/6-G-3,5
+      footprint: Polaris:J_SAFE
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: 0V_IO
+      mpn: Phoenix Contact MC 1,5/6-G-3,5
+      footprint: Polaris:J_SAFE
+      variant: ALL
+      dnp: false
+  J_AIENC:
+    ref: J20
+    description: AI 4x current + 4x voltage and encoder RS-422 combined terminal
+    mpn: Phoenix Contact MCDN 1,5/10-G1-3,5
+    footprint: Polaris:J_AIENC
+    pins:
+    - pin: '1'
+      net: AI1_I
+      mpn: Phoenix Contact MCDN 1,5/10-G1-3,5
+      footprint: Polaris:J_AIENC
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: AI2_I
+      mpn: Phoenix Contact MCDN 1,5/10-G1-3,5
+      footprint: Polaris:J_AIENC
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: AI3_I
+      mpn: Phoenix Contact MCDN 1,5/10-G1-3,5
+      footprint: Polaris:J_AIENC
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: AI4_I
+      mpn: Phoenix Contact MCDN 1,5/10-G1-3,5
+      footprint: Polaris:J_AIENC
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: AGND
+      mpn: Phoenix Contact MCDN 1,5/10-G1-3,5
+      footprint: Polaris:J_AIENC
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: AV1
+      mpn: Phoenix Contact MCDN 1,5/10-G1-3,5
+      footprint: Polaris:J_AIENC
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: AV2
+      mpn: Phoenix Contact MCDN 1,5/10-G1-3,5
+      footprint: Polaris:J_AIENC
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: AV3
+      mpn: Phoenix Contact MCDN 1,5/10-G1-3,5
+      footprint: Polaris:J_AIENC
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: AV4
+      mpn: Phoenix Contact MCDN 1,5/10-G1-3,5
+      footprint: Polaris:J_AIENC
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: AGND
+      mpn: Phoenix Contact MCDN 1,5/10-G1-3,5
+      footprint: Polaris:J_AIENC
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: ENC_A+
+      mpn: Phoenix Contact MCDN 1,5/10-G1-3,5
+      footprint: Polaris:J_AIENC
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: ENC_A-
+      mpn: Phoenix Contact MCDN 1,5/10-G1-3,5
+      footprint: Polaris:J_AIENC
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: ENC_B+
+      mpn: Phoenix Contact MCDN 1,5/10-G1-3,5
+      footprint: Polaris:J_AIENC
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: ENC_B-
+      mpn: Phoenix Contact MCDN 1,5/10-G1-3,5
+      footprint: Polaris:J_AIENC
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: ENC_Z+
+      mpn: Phoenix Contact MCDN 1,5/10-G1-3,5
+      footprint: Polaris:J_AIENC
+      variant: ALL
+      dnp: false
+    - pin: '16'
+      net: ENC_Z-
+      mpn: Phoenix Contact MCDN 1,5/10-G1-3,5
+      footprint: Polaris:J_AIENC
+      variant: ALL
+      dnp: false
+    - pin: '17'
+      net: 5V_ENC
+      mpn: Phoenix Contact MCDN 1,5/10-G1-3,5
+      footprint: Polaris:J_AIENC
+      variant: ALL
+      dnp: false
+    - pin: '18'
+      net: GND
+      mpn: Phoenix Contact MCDN 1,5/10-G1-3,5
+      footprint: Polaris:J_AIENC
+      variant: ALL
+      dnp: false
+    - pin: '19'
+      net: GND_CHASSIS
+      mpn: Phoenix Contact MCDN 1,5/10-G1-3,5
+      footprint: Polaris:J_AIENC
+      variant: ALL
+      dnp: false
+  J_COM:
+    ref: J15
+    description: 'Isolated comms rear terminal: CAN-FD 1-2 / RS-485 1-2'
+    mpn: Phoenix Contact MCDN 1,5/6-G1-3,5
+    footprint: Polaris:J_COM
+    pins:
+    - pin: '1'
+      net: CAN1_H
+      mpn: Phoenix Contact MCDN 1,5/6-G1-3,5
+      footprint: Polaris:J_COM
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: CAN1_L
+      mpn: Phoenix Contact MCDN 1,5/6-G1-3,5
+      footprint: Polaris:J_COM
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: GND_ISO
+      mpn: Phoenix Contact MCDN 1,5/6-G1-3,5
+      footprint: Polaris:J_COM
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: CAN2_H
+      mpn: Phoenix Contact MCDN 1,5/6-G1-3,5
+      footprint: Polaris:J_COM
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: CAN2_L
+      mpn: Phoenix Contact MCDN 1,5/6-G1-3,5
+      footprint: Polaris:J_COM
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: GND_ISO
+      mpn: Phoenix Contact MCDN 1,5/6-G1-3,5
+      footprint: Polaris:J_COM
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: RS485_1A
+      mpn: Phoenix Contact MCDN 1,5/6-G1-3,5
+      footprint: Polaris:J_COM
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: RS485_1B
+      mpn: Phoenix Contact MCDN 1,5/6-G1-3,5
+      footprint: Polaris:J_COM
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: GND_ISO
+      mpn: Phoenix Contact MCDN 1,5/6-G1-3,5
+      footprint: Polaris:J_COM
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: RS485_2A
+      mpn: Phoenix Contact MCDN 1,5/6-G1-3,5
+      footprint: Polaris:J_COM
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: RS485_2B
+      mpn: Phoenix Contact MCDN 1,5/6-G1-3,5
+      footprint: Polaris:J_COM
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: GND_ISO
+      mpn: Phoenix Contact MCDN 1,5/6-G1-3,5
+      footprint: Polaris:J_COM
+      variant: ALL
+      dnp: false
+  J_ETH1:
+    ref: J3
+    description: GbE MDI RJ45 magjack 1:1, 4 LEDs
+    mpn: '7499111447'
+    footprint: Polaris:J_ETH1
+    pins:
+    - pin: '1'
+      net: GBE0_MDI0_P
+      mpn: '7499111447'
+      footprint: Polaris:J_ETH1
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GBE0_MDI0_N
+      mpn: '7499111447'
+      footprint: Polaris:J_ETH1
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: GBE0_MDI1_P
+      mpn: '7499111447'
+      footprint: Polaris:J_ETH1
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: GBE0_MDI1_N
+      mpn: '7499111447'
+      footprint: Polaris:J_ETH1
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: GBE0_MDI2_P
+      mpn: '7499111447'
+      footprint: Polaris:J_ETH1
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: GBE0_MDI2_N
+      mpn: '7499111447'
+      footprint: Polaris:J_ETH1
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: GBE0_MDI3_P
+      mpn: '7499111447'
+      footprint: Polaris:J_ETH1
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: GBE0_MDI3_N
+      mpn: '7499111447'
+      footprint: Polaris:J_ETH1
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: GBE0_CTREF
+      mpn: '7499111447'
+      footprint: Polaris:J_ETH1
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: GND
+      mpn: '7499111447'
+      footprint: Polaris:J_ETH1
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: GBE0_LED1_A
+      mpn: '7499111447'
+      footprint: Polaris:J_ETH1
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: GBE0_LED1_K
+      mpn: '7499111447'
+      footprint: Polaris:J_ETH1
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: GBE0_LED2_A
+      mpn: '7499111447'
+      footprint: Polaris:J_ETH1
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: GBE0_LED2_K
+      mpn: '7499111447'
+      footprint: Polaris:J_ETH1
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: GND_CHASSIS
+      mpn: '7499111447'
+      footprint: Polaris:J_ETH1
+      variant: ALL
+      dnp: false
+    - pin: '16'
+      net: GND
+      mpn: '7499111447'
+      footprint: Polaris:J_ETH1
+      variant: ALL
+      dnp: false
+  J_ETH2:
+    ref: J4
+    description: GbE MDI RJ45 magjack 1:1, 4 LEDs
+    mpn: '7499111447'
+    footprint: Polaris:J_ETH2
+    pins:
+    - pin: '1'
+      net: GBE1_MDI0_P
+      mpn: '7499111447'
+      footprint: Polaris:J_ETH2
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GBE1_MDI0_N
+      mpn: '7499111447'
+      footprint: Polaris:J_ETH2
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: GBE1_MDI1_P
+      mpn: '7499111447'
+      footprint: Polaris:J_ETH2
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: GBE1_MDI1_N
+      mpn: '7499111447'
+      footprint: Polaris:J_ETH2
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: GBE1_MDI2_P
+      mpn: '7499111447'
+      footprint: Polaris:J_ETH2
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: GBE1_MDI2_N
+      mpn: '7499111447'
+      footprint: Polaris:J_ETH2
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: GBE1_MDI3_P
+      mpn: '7499111447'
+      footprint: Polaris:J_ETH2
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: GBE1_MDI3_N
+      mpn: '7499111447'
+      footprint: Polaris:J_ETH2
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: GBE1_CTREF
+      mpn: '7499111447'
+      footprint: Polaris:J_ETH2
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: GND
+      mpn: '7499111447'
+      footprint: Polaris:J_ETH2
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: GBE1_LED1_A
+      mpn: '7499111447'
+      footprint: Polaris:J_ETH2
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: GBE1_LED1_K
+      mpn: '7499111447'
+      footprint: Polaris:J_ETH2
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: GBE1_LED2_A
+      mpn: '7499111447'
+      footprint: Polaris:J_ETH2
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: GBE1_LED2_K
+      mpn: '7499111447'
+      footprint: Polaris:J_ETH2
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: GND_CHASSIS
+      mpn: '7499111447'
+      footprint: Polaris:J_ETH2
+      variant: ALL
+      dnp: false
+    - pin: '16'
+      net: GND
+      mpn: '7499111447'
+      footprint: Polaris:J_ETH2
+      variant: ALL
+      dnp: false
+  J_USBA1:
+    ref: J7
+    description: Dual stacked USB-A 2.0 (hub ports 1-2)
+    mpn: '61400826021'
+    footprint: Polaris:J_USBA1
+    pins:
+    - pin: '1'
+      net: VBUS_A1
+      mpn: '61400826021'
+      footprint: Polaris:J_USBA1
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: HUB7_DN1_DM
+      mpn: '61400826021'
+      footprint: Polaris:J_USBA1
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: HUB7_DN1_DP
+      mpn: '61400826021'
+      footprint: Polaris:J_USBA1
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: GND
+      mpn: '61400826021'
+      footprint: Polaris:J_USBA1
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: VBUS_A2
+      mpn: '61400826021'
+      footprint: Polaris:J_USBA1
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: HUB7_DN2_DM
+      mpn: '61400826021'
+      footprint: Polaris:J_USBA1
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: HUB7_DN2_DP
+      mpn: '61400826021'
+      footprint: Polaris:J_USBA1
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: GND
+      mpn: '61400826021'
+      footprint: Polaris:J_USBA1
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: GND_CHASSIS
+      mpn: '61400826021'
+      footprint: Polaris:J_USBA1
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: GND_CHASSIS
+      mpn: '61400826021'
+      footprint: Polaris:J_USBA1
+      variant: ALL
+      dnp: false
+  J_USBA2:
+    ref: J8
+    description: Single USB-A 2.0 (hub port 3)
+    mpn: '614004134726'
+    footprint: Polaris:J_USBA2
+    pins:
+    - pin: '1'
+      net: VBUS_A3
+      mpn: '614004134726'
+      footprint: Polaris:J_USBA2
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: HUB7_DN3_DM
+      mpn: '614004134726'
+      footprint: Polaris:J_USBA2
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: HUB7_DN3_DP
+      mpn: '614004134726'
+      footprint: Polaris:J_USBA2
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: GND
+      mpn: '614004134726'
+      footprint: Polaris:J_USBA2
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: GND_CHASSIS
+      mpn: '614004134726'
+      footprint: Polaris:J_USBA2
+      variant: ALL
+      dnp: false
+  J_HDMI:
+    ref: J10
+    description: HDMI-A receptacle from ADV7535
+    mpn: '685119134923'
+    footprint: Polaris:J_HDMI
+    pins:
+    - pin: '1'
+      net: HDMI_D0_P
+      mpn: '685119134923'
+      footprint: Polaris:J_HDMI
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: HDMI_D0_N
+      mpn: '685119134923'
+      footprint: Polaris:J_HDMI
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: HDMI_D1_P
+      mpn: '685119134923'
+      footprint: Polaris:J_HDMI
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: HDMI_D1_N
+      mpn: '685119134923'
+      footprint: Polaris:J_HDMI
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: HDMI_D2_P
+      mpn: '685119134923'
+      footprint: Polaris:J_HDMI
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: HDMI_D2_N
+      mpn: '685119134923'
+      footprint: Polaris:J_HDMI
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: HDMI_CK_P
+      mpn: '685119134923'
+      footprint: Polaris:J_HDMI
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: HDMI_CK_N
+      mpn: '685119134923'
+      footprint: Polaris:J_HDMI
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: HDMI_CEC
+      mpn: '685119134923'
+      footprint: Polaris:J_HDMI
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: HDMI_DDC_SCL
+      mpn: '685119134923'
+      footprint: Polaris:J_HDMI
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: HDMI_DDC_SDA
+      mpn: '685119134923'
+      footprint: Polaris:J_HDMI
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: HDMI_HPD
+      mpn: '685119134923'
+      footprint: Polaris:J_HDMI
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: HDMI_5V
+      mpn: '685119134923'
+      footprint: Polaris:J_HDMI
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: GND
+      mpn: '685119134923'
+      footprint: Polaris:J_HDMI
+      variant: ALL
+      dnp: false
+    - pin: '16'
+      net: GND_CHASSIS
+      mpn: '685119134923'
+      footprint: Polaris:J_HDMI
+      variant: ALL
+      dnp: false
+  J_LVDS:
+    ref: J11
+    description: 'Display signal harness: dual-link LVDS + USB touch, 30-pos'
+    mpn: DF19G-30S-1H(55)
+    footprint: Polaris:J_LVDS
+    pins:
+    - pin: '1'
+      net: LVDS_TX0_P
+      mpn: DF19G-30S-1H(55)
+      footprint: Polaris:J_LVDS
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: LVDS_TX0_N
+      mpn: DF19G-30S-1H(55)
+      footprint: Polaris:J_LVDS
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: LVDS_TX1_P
+      mpn: DF19G-30S-1H(55)
+      footprint: Polaris:J_LVDS
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: LVDS_TX1_N
+      mpn: DF19G-30S-1H(55)
+      footprint: Polaris:J_LVDS
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: LVDS_TX2_P
+      mpn: DF19G-30S-1H(55)
+      footprint: Polaris:J_LVDS
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: LVDS_TX2_N
+      mpn: DF19G-30S-1H(55)
+      footprint: Polaris:J_LVDS
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: LVDS_TX3_P
+      mpn: DF19G-30S-1H(55)
+      footprint: Polaris:J_LVDS
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: LVDS_TX3_N
+      mpn: DF19G-30S-1H(55)
+      footprint: Polaris:J_LVDS
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: LVDS_CLK_P
+      mpn: DF19G-30S-1H(55)
+      footprint: Polaris:J_LVDS
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: LVDS_CLK_N
+      mpn: DF19G-30S-1H(55)
+      footprint: Polaris:J_LVDS
+      variant: ALL
+      dnp: false
+    - pin: '21'
+      net: HUB7_DN6_DP
+      mpn: DF19G-30S-1H(55)
+      footprint: Polaris:J_LVDS
+      variant: ALL
+      dnp: false
+    - pin: '22'
+      net: HUB7_DN6_DM
+      mpn: DF19G-30S-1H(55)
+      footprint: Polaris:J_LVDS
+      variant: ALL
+      dnp: false
+    - pin: '23'
+      net: +5V_CAR
+      mpn: DF19G-30S-1H(55)
+      footprint: Polaris:J_LVDS
+      variant: ALL
+      dnp: false
+    - pin: '24'
+      net: GND
+      mpn: DF19G-30S-1H(55)
+      footprint: Polaris:J_LVDS
+      variant: ALL
+      dnp: false
+    - pin: '25'
+      net: GND
+      mpn: DF19G-30S-1H(55)
+      footprint: Polaris:J_LVDS
+      variant: ALL
+      dnp: false
+    - pin: '26'
+      net: GND
+      mpn: DF19G-30S-1H(55)
+      footprint: Polaris:J_LVDS
+      variant: ALL
+      dnp: false
+    - pin: '27'
+      net: GND
+      mpn: DF19G-30S-1H(55)
+      footprint: Polaris:J_LVDS
+      variant: ALL
+      dnp: false
+    - pin: '28'
+      net: GND
+      mpn: DF19G-30S-1H(55)
+      footprint: Polaris:J_LVDS
+      variant: ALL
+      dnp: false
+    - pin: '29'
+      net: GND
+      mpn: DF19G-30S-1H(55)
+      footprint: Polaris:J_LVDS
+      variant: ALL
+      dnp: false
+    - pin: '30'
+      net: GND_CHASSIS
+      mpn: DF19G-30S-1H(55)
+      footprint: Polaris:J_LVDS
+      variant: ALL
+      dnp: false
+  J_PNL:
+    ref: J12
+    description: Panel power harness 4-pos Micro-Fit 3.0
+    mpn: 43045-0412
+    footprint: Polaris:J_PNL
+    pins:
+    - pin: '1'
+      net: 24V_PNL
+      mpn: 43045-0412
+      footprint: Polaris:J_PNL
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: 43045-0412
+      footprint: Polaris:J_PNL
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: BL_EN
+      mpn: 43045-0412
+      footprint: Polaris:J_PNL
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: BL_PWM
+      mpn: 43045-0412
+      footprint: Polaris:J_PNL
+      variant: ALL
+      dnp: false
+  J_SVC:
+    ref: J5
+    description: Service USB-C 2.0 UFP receptacle, CC1/CC2 Rd 5.1 kOhm
+    mpn: USB4105-GF-A
+    footprint: Polaris:J_SVC
+    pins:
+    - pin: '1'
+      net: SVC_VBUS
+      mpn: USB4105-GF-A
+      footprint: Polaris:J_SVC
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: USB4105-GF-A
+      footprint: Polaris:J_SVC
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: SVC_CC1
+      mpn: USB4105-GF-A
+      footprint: Polaris:J_SVC
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: SVC_CC2
+      mpn: USB4105-GF-A
+      footprint: Polaris:J_SVC
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: SVC_DP
+      mpn: USB4105-GF-A
+      footprint: Polaris:J_SVC
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: SVC_DM
+      mpn: USB4105-GF-A
+      footprint: Polaris:J_SVC
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: GND_CHASSIS
+      mpn: USB4105-GF-A
+      footprint: Polaris:J_SVC
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: GND
+      mpn: USB4105-GF-A
+      footprint: Polaris:J_SVC
+      variant: ALL
+      dnp: false
+  J_SD:
+    ref: J9
+    description: microSD push-push socket on SMARC SDIO (4-bit)
+    mpn: 104031-0811
+    footprint: Polaris:J_SD
+    pins:
+    - pin: '1'
+      net: SD_VDD
+      mpn: 104031-0811
+      footprint: Polaris:J_SD
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: 104031-0811
+      footprint: Polaris:J_SD
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: SDIO_CK
+      mpn: 104031-0811
+      footprint: Polaris:J_SD
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: SDIO_CMD
+      mpn: 104031-0811
+      footprint: Polaris:J_SD
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: SDIO_D0
+      mpn: 104031-0811
+      footprint: Polaris:J_SD
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: SDIO_D1
+      mpn: 104031-0811
+      footprint: Polaris:J_SD
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: SDIO_D2
+      mpn: 104031-0811
+      footprint: Polaris:J_SD
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: SDIO_D3
+      mpn: 104031-0811
+      footprint: Polaris:J_SD
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: SDIO_CD#
+      mpn: 104031-0811
+      footprint: Polaris:J_SD
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: SDIO_WP
+      mpn: 104031-0811
+      footprint: Polaris:J_SD
+      variant: ALL
+      dnp: false
+  J_232:
+    ref: J16
+    description: RS-232 DE-9 male DTE right-angle, metal shell
+    mpn: L717SDE09PA4CH4F
+    footprint: Polaris:J_232
+    pins:
+    - pin: '1'
+      net: RS232_DCD
+      mpn: L717SDE09PA4CH4F
+      footprint: Polaris:J_232
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: RS232_RXD
+      mpn: L717SDE09PA4CH4F
+      footprint: Polaris:J_232
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: RS232_TXD
+      mpn: L717SDE09PA4CH4F
+      footprint: Polaris:J_232
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: RS232_DTR
+      mpn: L717SDE09PA4CH4F
+      footprint: Polaris:J_232
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: GND
+      mpn: L717SDE09PA4CH4F
+      footprint: Polaris:J_232
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: RS232_DSR
+      mpn: L717SDE09PA4CH4F
+      footprint: Polaris:J_232
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: RS232_RTS
+      mpn: L717SDE09PA4CH4F
+      footprint: Polaris:J_232
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: RS232_CTS
+      mpn: L717SDE09PA4CH4F
+      footprint: Polaris:J_232
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: RS232_RI
+      mpn: L717SDE09PA4CH4F
+      footprint: Polaris:J_232
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: GND_CHASSIS
+      mpn: L717SDE09PA4CH4F
+      footprint: Polaris:J_232
+      variant: ALL
+      dnp: false
+  J_JTAGB:
+    ref: J6
+    description: 2x5 1.27 mm Arm Cortex JTAG bridge header, factory cable to module
+    mpn: FTSH-105-01-L-DV-K
+    footprint: Polaris:J_JTAGB
+    pins:
+    - pin: '1'
+      net: +3V3
+      mpn: FTSH-105-01-L-DV-K
+      footprint: Polaris:J_JTAGB
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: JTAG_TMS
+      mpn: FTSH-105-01-L-DV-K
+      footprint: Polaris:J_JTAGB
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: GND
+      mpn: FTSH-105-01-L-DV-K
+      footprint: Polaris:J_JTAGB
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: JTAG_TCK
+      mpn: FTSH-105-01-L-DV-K
+      footprint: Polaris:J_JTAGB
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: GND
+      mpn: FTSH-105-01-L-DV-K
+      footprint: Polaris:J_JTAGB
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: JTAG_TDO
+      mpn: FTSH-105-01-L-DV-K
+      footprint: Polaris:J_JTAGB
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: GND
+      mpn: FTSH-105-01-L-DV-K
+      footprint: Polaris:J_JTAGB
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: JTAG_TDI
+      mpn: FTSH-105-01-L-DV-K
+      footprint: Polaris:J_JTAGB
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: GND
+      mpn: FTSH-105-01-L-DV-K
+      footprint: Polaris:J_JTAGB
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: RESET_IN#
+      mpn: FTSH-105-01-L-DV-K
+      footprint: Polaris:J_JTAGB
+      variant: ALL
+      dnp: false
+  J_EXP:
+    ref: J23
+    description: 2x10 1.27 mm internal expansion header, 3.3 V levels
+    mpn: FTSH-110-01-L-DV-K
+    footprint: Polaris:J_EXP
+    pins:
+    - pin: '1'
+      net: +3V3
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Polaris:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: +5V_CAR
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Polaris:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: GND
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Polaris:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: GND
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Polaris:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: EXP_SPI0_CK
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Polaris:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: EXP_SPI0_CS0
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Polaris:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: EXP_SPI0_MOSI
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Polaris:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: EXP_SPI0_MISO
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Polaris:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: GND
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Polaris:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: GND
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Polaris:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: EXP_I2C_SCL
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Polaris:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: EXP_I2C_SDA
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Polaris:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: GBE0_SDP_3V3
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Polaris:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: PWM_OUT_3V3
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Polaris:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: EXP_GPIO3_3V3
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Polaris:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '16'
+      net: GND
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Polaris:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '19'
+      net: GND
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Polaris:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '20'
+      net: GND
+      mpn: FTSH-110-01-L-DV-K
+      footprint: Polaris:J_EXP
+      variant: ALL
+      dnp: false
+  J_GATE:
+    ref: J24
+    description: 2x5 2.54 mm drive-interface header (DV-3)
+    mpn: '61201021621'
+    footprint: Polaris:J_GATE
+    pins:
+    - pin: '1'
+      net: PWM_OUT_5V
+      mpn: '61201021621'
+      footprint: Polaris:J_GATE
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GATE_DIR_5V
+      mpn: '61201021621'
+      footprint: Polaris:J_GATE
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: GATE_EN_5V
+      mpn: '61201021621'
+      footprint: Polaris:J_GATE
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: GATE_FAULT#
+      mpn: '61201021621'
+      footprint: Polaris:J_GATE
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: AI_VSENSE
+      mpn: '61201021621'
+      footprint: Polaris:J_GATE
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: GND
+      mpn: '61201021621'
+      footprint: Polaris:J_GATE
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: +5V_CAR
+      mpn: '61201021621'
+      footprint: Polaris:J_GATE
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: GND
+      mpn: '61201021621'
+      footprint: Polaris:J_GATE
+      variant: ALL
+      dnp: false
+  J_AUD:
+    ref: J14
+    description: Internal 2x3 audio header (DV-2)
+    mpn: '61200621621'
+    footprint: Polaris:J_AUD
+    pins:
+    - pin: '1'
+      net: LINE_L
+      mpn: '61200621621'
+      footprint: Polaris:J_AUD
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: LINE_R
+      mpn: '61200621621'
+      footprint: Polaris:J_AUD
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: MIC
+      mpn: '61200621621'
+      footprint: Polaris:J_AUD
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: MIC_BIAS
+      mpn: '61200621621'
+      footprint: Polaris:J_AUD
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: AGND
+      mpn: '61200621621'
+      footprint: Polaris:J_AUD
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: AGND
+      mpn: '61200621621'
+      footprint: Polaris:J_AUD
+      variant: ALL
+      dnp: false
+  J_CAM:
+    ref: J13
+    description: 22-pin 0.5 mm FPC CSI-2 camera connector
+    mpn: FH12-22S-0.5SH(55)
+    footprint: Polaris:J_CAM
+    pins:
+    - pin: '1'
+      net: CAM_3V3
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Polaris:J_CAM
+      variant: FULL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Polaris:J_CAM
+      variant: FULL
+      dnp: false
+    - pin: '3'
+      net: CAM_RST#
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Polaris:J_CAM
+      variant: FULL
+      dnp: false
+    - pin: '4'
+      net: CAM_SCL_3V3
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Polaris:J_CAM
+      variant: FULL
+      dnp: false
+    - pin: '5'
+      net: CAM_SDA_3V3
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Polaris:J_CAM
+      variant: FULL
+      dnp: false
+    - pin: '6'
+      net: CSI1_CK_P
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Polaris:J_CAM
+      variant: FULL
+      dnp: false
+    - pin: '7'
+      net: CSI1_CK_N
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Polaris:J_CAM
+      variant: FULL
+      dnp: false
+    - pin: '8'
+      net: CSI1_D0_P
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Polaris:J_CAM
+      variant: FULL
+      dnp: false
+    - pin: '9'
+      net: CSI1_D0_N
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Polaris:J_CAM
+      variant: FULL
+      dnp: false
+    - pin: '10'
+      net: CSI1_D1_P
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Polaris:J_CAM
+      variant: FULL
+      dnp: false
+    - pin: '11'
+      net: CSI1_D1_N
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Polaris:J_CAM
+      variant: FULL
+      dnp: false
+    - pin: '12'
+      net: CSI1_D2_P
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Polaris:J_CAM
+      variant: FULL
+      dnp: false
+    - pin: '13'
+      net: CSI1_D2_N
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Polaris:J_CAM
+      variant: FULL
+      dnp: false
+    - pin: '14'
+      net: CSI1_D3_P
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Polaris:J_CAM
+      variant: FULL
+      dnp: false
+    - pin: '15'
+      net: CSI1_D3_N
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Polaris:J_CAM
+      variant: FULL
+      dnp: false
+    - pin: '16'
+      net: CAM_MCK
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Polaris:J_CAM
+      variant: FULL
+      dnp: false
+    - pin: '17'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Polaris:J_CAM
+      variant: FULL
+      dnp: false
+    - pin: '18'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Polaris:J_CAM
+      variant: FULL
+      dnp: false
+    - pin: '19'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Polaris:J_CAM
+      variant: FULL
+      dnp: false
+    - pin: '20'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Polaris:J_CAM
+      variant: FULL
+      dnp: false
+    - pin: '21'
+      net: GND
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Polaris:J_CAM
+      variant: FULL
+      dnp: false
+    - pin: '22'
+      net: GND_CHASSIS
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Polaris:J_CAM
+      variant: FULL
+      dnp: false
+  J_M2:
+    ref: J21
+    description: M.2 B-key 3042 connector (LTE, USB 2.0)
+    mpn: 2199230-4
+    footprint: Polaris:J_M2
+    pins:
+    - pin: '1'
+      net: GND
+      mpn: 2199230-4
+      footprint: Polaris:J_M2
+      variant: FULL
+      dnp: false
+    - pin: '2'
+      net: +3V3_M2
+      mpn: 2199230-4
+      footprint: Polaris:J_M2
+      variant: FULL
+      dnp: false
+    - pin: '3'
+      net: HUB7_DN5_DM
+      mpn: 2199230-4
+      footprint: Polaris:J_M2
+      variant: FULL
+      dnp: false
+    - pin: '4'
+      net: HUB7_DN5_DP
+      mpn: 2199230-4
+      footprint: Polaris:J_M2
+      variant: FULL
+      dnp: false
+    - pin: '5'
+      net: GND
+      mpn: 2199230-4
+      footprint: Polaris:J_M2
+      variant: FULL
+      dnp: false
+    - pin: '6'
+      net: SIM_VCC
+      mpn: 2199230-4
+      footprint: Polaris:J_M2
+      variant: FULL
+      dnp: false
+    - pin: '7'
+      net: SIM_RST
+      mpn: 2199230-4
+      footprint: Polaris:J_M2
+      variant: FULL
+      dnp: false
+    - pin: '8'
+      net: SIM_CLK
+      mpn: 2199230-4
+      footprint: Polaris:J_M2
+      variant: FULL
+      dnp: false
+    - pin: '9'
+      net: SIM_DATA
+      mpn: 2199230-4
+      footprint: Polaris:J_M2
+      variant: FULL
+      dnp: false
+    - pin: '10'
+      net: SIM_DET#
+      mpn: 2199230-4
+      footprint: Polaris:J_M2
+      variant: FULL
+      dnp: false
+    - pin: '13'
+      net: GND
+      mpn: 2199230-4
+      footprint: Polaris:J_M2
+      variant: FULL
+      dnp: false
+    - pin: '14'
+      net: M2_W_DISABLE#
+      mpn: 2199230-4
+      footprint: Polaris:J_M2
+      variant: FULL
+      dnp: false
+    - pin: '15'
+      net: M2_RESET#
+      mpn: 2199230-4
+      footprint: Polaris:J_M2
+      variant: FULL
+      dnp: false
+    - pin: '17'
+      net: GND
+      mpn: 2199230-4
+      footprint: Polaris:J_M2
+      variant: FULL
+      dnp: false
+    - pin: '18'
+      net: GND
+      mpn: 2199230-4
+      footprint: Polaris:J_M2
+      variant: FULL
+      dnp: false
+    - pin: '19'
+      net: GND
+      mpn: 2199230-4
+      footprint: Polaris:J_M2
+      variant: FULL
+      dnp: false
+    - pin: '20'
+      net: GND
+      mpn: 2199230-4
+      footprint: Polaris:J_M2
+      variant: FULL
+      dnp: false
+  J_SIM:
+    ref: J22
+    description: nano-SIM push-push for M.2 LTE
+    mpn: 104224-0820
+    footprint: Polaris:J_SIM
+    pins:
+    - pin: '1'
+      net: SIM_VCC
+      mpn: 104224-0820
+      footprint: Polaris:J_SIM
+      variant: FULL
+      dnp: false
+    - pin: '2'
+      net: SIM_RST
+      mpn: 104224-0820
+      footprint: Polaris:J_SIM
+      variant: FULL
+      dnp: false
+    - pin: '3'
+      net: SIM_CLK
+      mpn: 104224-0820
+      footprint: Polaris:J_SIM
+      variant: FULL
+      dnp: false
+    - pin: '4'
+      net: SIM_DATA
+      mpn: 104224-0820
+      footprint: Polaris:J_SIM
+      variant: FULL
+      dnp: false
+    - pin: '5'
+      net: SIM_DET#
+      mpn: 104224-0820
+      footprint: Polaris:J_SIM
+      variant: FULL
+      dnp: false
+    - pin: '6'
+      net: GND
+      mpn: 104224-0820
+      footprint: Polaris:J_SIM
+      variant: FULL
+      dnp: false
+  SW_BOOT:
+    ref: SW4
+    description: '4-position DIP to GND: BOOT_SEL0-2#, FORCE_RECOV#'
+    mpn: 219-4MST
+    footprint: Polaris:SW_BOOT
+    pins:
+    - pin: '1'
+      net: BOOT_SEL0#
+      mpn: 219-4MST
+      footprint: Polaris:SW_BOOT
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: 219-4MST
+      footprint: Polaris:SW_BOOT
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: BOOT_SEL1#
+      mpn: 219-4MST
+      footprint: Polaris:SW_BOOT
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: GND
+      mpn: 219-4MST
+      footprint: Polaris:SW_BOOT
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: BOOT_SEL2#
+      mpn: 219-4MST
+      footprint: Polaris:SW_BOOT
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: GND
+      mpn: 219-4MST
+      footprint: Polaris:SW_BOOT
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: FORCE_RECOV#
+      mpn: 219-4MST
+      footprint: Polaris:SW_BOOT
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: GND
+      mpn: 219-4MST
+      footprint: Polaris:SW_BOOT
+      variant: ALL
+      dnp: false
+  SW_PWR:
+    ref: SW1
+    description: Tactile button, open-drain to GND
+    mpn: PTS645SM43SMTR92 LFS
+    footprint: Polaris:SW_PWR
+    pins:
+    - pin: '1'
+      net: POWER_BTN#
+      mpn: PTS645SM43SMTR92 LFS
+      footprint: Polaris:SW_PWR
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: PTS645SM43SMTR92 LFS
+      footprint: Polaris:SW_PWR
+      variant: ALL
+      dnp: false
+  SW_RST:
+    ref: SW2
+    description: Tactile button, open-drain to GND
+    mpn: PTS645SM43SMTR92 LFS
+    footprint: Polaris:SW_RST
+    pins:
+    - pin: '1'
+      net: RESET_IN#
+      mpn: PTS645SM43SMTR92 LFS
+      footprint: Polaris:SW_RST
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: PTS645SM43SMTR92 LFS
+      footprint: Polaris:SW_RST
+      variant: ALL
+      dnp: false
+  SW_REC:
+    ref: SW3
+    description: Tactile button, open-drain to GND
+    mpn: PTS645SM43SMTR92 LFS
+    footprint: Polaris:SW_REC
+    pins:
+    - pin: '1'
+      net: SW_REC#
+      mpn: PTS645SM43SMTR92 LFS
+      footprint: Polaris:SW_REC
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: PTS645SM43SMTR92 LFS
+      footprint: Polaris:SW_REC
+      variant: ALL
+      dnp: false
+  J_SMARC:
+    ref: J2
+    description: SMARC 2.1.1 314-pin MXM 3.0 edge connector, 5.0 mm stack
+    mpn: Foxconn AS0B821-S78B
+    footprint: Polaris:J_SMARC
+    pins:
+    - pin: '1'
+      net: VDD_IN
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: VDD_IN
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: VDD_IN
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: VDD_IN
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: VDD_IN
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: VDD_IN
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: VDD_IN
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: VDD_IN
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: VDD_IN
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: VDD_IN
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: GND
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: GND
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: GND
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: GND
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: GND
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '16'
+      net: GND
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '17'
+      net: GND
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '18'
+      net: GND
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '19'
+      net: GND
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '20'
+      net: GND
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '51'
+      net: GBE0_MDI0_P
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '52'
+      net: GBE0_MDI0_N
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '53'
+      net: GBE0_MDI1_P
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '54'
+      net: GBE0_MDI1_N
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '55'
+      net: GBE0_MDI2_P
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '56'
+      net: GBE0_MDI2_N
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '57'
+      net: GBE0_MDI3_P
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '58'
+      net: GBE0_MDI3_N
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '59'
+      net: GBE0_CTREF
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '60'
+      net: GBE0_SDP
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '61'
+      net: GBE1_MDI0_P
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '62'
+      net: GBE1_MDI0_N
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '63'
+      net: GBE1_MDI1_P
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '64'
+      net: GBE1_MDI1_N
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '65'
+      net: GBE1_MDI2_P
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '66'
+      net: GBE1_MDI2_N
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '67'
+      net: GBE1_MDI3_P
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '68'
+      net: GBE1_MDI3_N
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '69'
+      net: GBE1_CTREF
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '71'
+      net: SMARC_USB0_DP
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '72'
+      net: SMARC_USB0_DM
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '76'
+      net: SMARC_USB1_DP
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '77'
+      net: SMARC_USB1_DM
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '81'
+      net: DSI0_CLK_P
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '82'
+      net: DSI0_CLK_N
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '83'
+      net: DSI0_D0_P
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '84'
+      net: DSI0_D0_N
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '85'
+      net: DSI0_D1_P
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '86'
+      net: DSI0_D1_N
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '87'
+      net: DSI0_D2_P
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '88'
+      net: DSI0_D2_N
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '89'
+      net: DSI0_D3_P
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '90'
+      net: DSI0_D3_N
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '95'
+      net: CSI1_CK_P
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '96'
+      net: CSI1_CK_N
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '97'
+      net: CSI1_D0_P
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '98'
+      net: CSI1_D0_N
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '99'
+      net: CSI1_D1_P
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '100'
+      net: CSI1_D1_N
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '101'
+      net: CSI1_D2_P
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '102'
+      net: CSI1_D2_N
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '103'
+      net: CSI1_D3_P
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '104'
+      net: CSI1_D3_N
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '105'
+      net: I2C_PM_SCL
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '106'
+      net: I2C_PM_SDA
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '107'
+      net: I2C_GP_SCL
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '108'
+      net: I2C_GP_SDA
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '109'
+      net: I2C_CAM_SCL
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '110'
+      net: I2C_CAM_SDA
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '111'
+      net: I2C_LCD_SCL
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '112'
+      net: I2C_LCD_SDA
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '115'
+      net: SER0_TX
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '116'
+      net: SER0_RX
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '121'
+      net: SER1_TX
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '122'
+      net: SER1_RX
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '123'
+      net: SER2_TX
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '124'
+      net: SER2_RX
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '125'
+      net: SER2_RTS
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '127'
+      net: SER3_TX
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '128'
+      net: SER3_RX
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '131'
+      net: CAN0_TX
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '132'
+      net: CAN0_RX
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '133'
+      net: CAN1_TX
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '134'
+      net: CAN1_RX
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '141'
+      net: SPI0_CS0_N
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '142'
+      net: SPI0_CK
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '143'
+      net: SPI0_DIN
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '144'
+      net: SPI0_DO
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '145'
+      net: SPI0_CS1_N
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '151'
+      net: SPI1_CS0_N
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '152'
+      net: SPI1_CS1_N
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '153'
+      net: SPI1_CK
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '154'
+      net: SPI1_IO0
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '155'
+      net: SPI1_IO1
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '161'
+      net: I2S0_LRCK
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '162'
+      net: I2S0_SDOUT
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '163'
+      net: I2S0_SDIN
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '164'
+      net: I2S0_CK
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '165'
+      net: AUDIO_MCK
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '171'
+      net: SDIO_CK
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '172'
+      net: SDIO_CMD
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '173'
+      net: SDIO_D0
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '174'
+      net: SDIO_D1
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '175'
+      net: SDIO_D2
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '176'
+      net: SDIO_D3
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '177'
+      net: SDIO_CD#
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '178'
+      net: SDIO_WP
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '179'
+      net: SDIO_PWR_EN
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '181'
+      net: LED_SYS
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '182'
+      net: CAN0_TERM
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '183'
+      net: WDT_KICK
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '184'
+      net: EXP_GPIO3
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '185'
+      net: TPM_PIRQ#
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '186'
+      net: PWM_OUT
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '187'
+      net: SW_REC#
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '188'
+      net: FIELD_IRQ_1V8
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '189'
+      net: AI_RDY_1V8
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '190'
+      net: ENC_INDEX_1V8
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '191'
+      net: SAFE_ALARM_1V8
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '192'
+      net: EXP_INT#
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '195'
+      net: PWM_OUT
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '201'
+      net: BOOT_SEL0#
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '202'
+      net: BOOT_SEL1#
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '203'
+      net: BOOT_SEL2#
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '204'
+      net: FORCE_RECOV#
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '205'
+      net: POWER_BTN#
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '206'
+      net: RESET_IN#
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '207'
+      net: RESET_OUT#
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '208'
+      net: CARRIER_PWR_ON
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '209'
+      net: WDT_TIME_OUT#
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '210'
+      net: VDD_RTC
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '212'
+      net: BL_EN
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '213'
+      net: BL_PWM
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '215'
+      net: CAM_MCK
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '216'
+      net: CAM_PWR_EN
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+    - pin: '217'
+      net: CAM_RST#
+      mpn: Foxconn AS0B821-S78B
+      footprint: Polaris:J_SMARC
+      variant: ALL
+      dnp: false
+smarc_pins:
+- pin: 1
+  name: VDD_IN
+  kind: pwr
+  net: VDD_IN
+- pin: 2
+  name: VDD_IN
+  kind: pwr
+  net: VDD_IN
+- pin: 3
+  name: VDD_IN
+  kind: pwr
+  net: VDD_IN
+- pin: 4
+  name: VDD_IN
+  kind: pwr
+  net: VDD_IN
+- pin: 5
+  name: VDD_IN
+  kind: pwr
+  net: VDD_IN
+- pin: 6
+  name: VDD_IN
+  kind: pwr
+  net: VDD_IN
+- pin: 7
+  name: VDD_IN
+  kind: pwr
+  net: VDD_IN
+- pin: 8
+  name: VDD_IN
+  kind: pwr
+  net: VDD_IN
+- pin: 9
+  name: VDD_IN
+  kind: pwr
+  net: VDD_IN
+- pin: 10
+  name: VDD_IN
+  kind: pwr
+  net: VDD_IN
+- pin: 11
+  name: GND
+  kind: gnd
+  net: GND
+- pin: 12
+  name: GND
+  kind: gnd
+  net: GND
+- pin: 13
+  name: GND
+  kind: gnd
+  net: GND
+- pin: 14
+  name: GND
+  kind: gnd
+  net: GND
+- pin: 15
+  name: GND
+  kind: gnd
+  net: GND
+- pin: 16
+  name: GND
+  kind: gnd
+  net: GND
+- pin: 17
+  name: GND
+  kind: gnd
+  net: GND
+- pin: 18
+  name: GND
+  kind: gnd
+  net: GND
+- pin: 19
+  name: GND
+  kind: gnd
+  net: GND
+- pin: 20
+  name: GND
+  kind: gnd
+  net: GND
+- pin: 21
+  name: SMARC_21
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 22
+  name: SMARC_22
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 23
+  name: SMARC_23
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 24
+  name: SMARC_24
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 25
+  name: SMARC_25
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 26
+  name: SMARC_26
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 27
+  name: SMARC_27
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 28
+  name: SMARC_28
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 29
+  name: SMARC_29
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 30
+  name: SMARC_30
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 31
+  name: SMARC_31
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 32
+  name: SMARC_32
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 33
+  name: SMARC_33
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 34
+  name: SMARC_34
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 35
+  name: SMARC_35
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 36
+  name: SMARC_36
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 37
+  name: SMARC_37
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 38
+  name: SMARC_38
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 39
+  name: SMARC_39
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 40
+  name: SMARC_40
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 41
+  name: SMARC_41
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 42
+  name: SMARC_42
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 43
+  name: SMARC_43
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 44
+  name: SMARC_44
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 45
+  name: SMARC_45
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 46
+  name: SMARC_46
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 47
+  name: SMARC_47
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 48
+  name: SMARC_48
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 49
+  name: SMARC_49
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 50
+  name: SMARC_50
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 51
+  name: GBE0_MDI0_P
+  kind: io
+  net: GBE0_MDI0_P
+- pin: 52
+  name: GBE0_MDI0_N
+  kind: io
+  net: GBE0_MDI0_N
+- pin: 53
+  name: GBE0_MDI1_P
+  kind: io
+  net: GBE0_MDI1_P
+- pin: 54
+  name: GBE0_MDI1_N
+  kind: io
+  net: GBE0_MDI1_N
+- pin: 55
+  name: GBE0_MDI2_P
+  kind: io
+  net: GBE0_MDI2_P
+- pin: 56
+  name: GBE0_MDI2_N
+  kind: io
+  net: GBE0_MDI2_N
+- pin: 57
+  name: GBE0_MDI3_P
+  kind: io
+  net: GBE0_MDI3_P
+- pin: 58
+  name: GBE0_MDI3_N
+  kind: io
+  net: GBE0_MDI3_N
+- pin: 59
+  name: GBE0_CTREF
+  kind: io
+  net: GBE0_CTREF
+- pin: 60
+  name: GBE0_SDP
+  kind: io
+  net: GBE0_SDP
+- pin: 61
+  name: GBE1_MDI0_P
+  kind: io
+  net: GBE1_MDI0_P
+- pin: 62
+  name: GBE1_MDI0_N
+  kind: io
+  net: GBE1_MDI0_N
+- pin: 63
+  name: GBE1_MDI1_P
+  kind: io
+  net: GBE1_MDI1_P
+- pin: 64
+  name: GBE1_MDI1_N
+  kind: io
+  net: GBE1_MDI1_N
+- pin: 65
+  name: GBE1_MDI2_P
+  kind: io
+  net: GBE1_MDI2_P
+- pin: 66
+  name: GBE1_MDI2_N
+  kind: io
+  net: GBE1_MDI2_N
+- pin: 67
+  name: GBE1_MDI3_P
+  kind: io
+  net: GBE1_MDI3_P
+- pin: 68
+  name: GBE1_MDI3_N
+  kind: io
+  net: GBE1_MDI3_N
+- pin: 69
+  name: GBE1_CTREF
+  kind: io
+  net: GBE1_CTREF
+- pin: 70
+  name: GBE1_SDP
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 71
+  name: USB0_D_P
+  kind: io
+  net: SMARC_USB0_DP
+- pin: 72
+  name: USB0_D_N
+  kind: io
+  net: SMARC_USB0_DM
+- pin: 73
+  name: USB0_VBUS_DET
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 74
+  name: USB0_OTG_ID
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 75
+  name: USB0_EN_OC_N
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 76
+  name: USB1_D_P
+  kind: io
+  net: SMARC_USB1_DP
+- pin: 77
+  name: USB1_D_N
+  kind: io
+  net: SMARC_USB1_DM
+- pin: 78
+  name: USB1_EN_OC_N
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 79
+  name: SMARC_79
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 80
+  name: SMARC_80
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 81
+  name: DSI0_CLK_P
+  kind: io
+  net: DSI0_CLK_P
+- pin: 82
+  name: DSI0_CLK_N
+  kind: io
+  net: DSI0_CLK_N
+- pin: 83
+  name: DSI0_D0_P
+  kind: io
+  net: DSI0_D0_P
+- pin: 84
+  name: DSI0_D0_N
+  kind: io
+  net: DSI0_D0_N
+- pin: 85
+  name: DSI0_D1_P
+  kind: io
+  net: DSI0_D1_P
+- pin: 86
+  name: DSI0_D1_N
+  kind: io
+  net: DSI0_D1_N
+- pin: 87
+  name: DSI0_D2_P
+  kind: io
+  net: DSI0_D2_P
+- pin: 88
+  name: DSI0_D2_N
+  kind: io
+  net: DSI0_D2_N
+- pin: 89
+  name: DSI0_D3_P
+  kind: io
+  net: DSI0_D3_P
+- pin: 90
+  name: DSI0_D3_N
+  kind: io
+  net: DSI0_D3_N
+- pin: 91
+  name: SMARC_91
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 92
+  name: SMARC_92
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 93
+  name: SMARC_93
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 94
+  name: SMARC_94
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 95
+  name: CSI1_CK_P
+  kind: io
+  net: CSI1_CK_P
+- pin: 96
+  name: CSI1_CK_N
+  kind: io
+  net: CSI1_CK_N
+- pin: 97
+  name: CSI1_D0_P
+  kind: io
+  net: CSI1_D0_P
+- pin: 98
+  name: CSI1_D0_N
+  kind: io
+  net: CSI1_D0_N
+- pin: 99
+  name: CSI1_D1_P
+  kind: io
+  net: CSI1_D1_P
+- pin: 100
+  name: CSI1_D1_N
+  kind: io
+  net: CSI1_D1_N
+- pin: 101
+  name: CSI1_D2_P
+  kind: io
+  net: CSI1_D2_P
+- pin: 102
+  name: CSI1_D2_N
+  kind: io
+  net: CSI1_D2_N
+- pin: 103
+  name: CSI1_D3_P
+  kind: io
+  net: CSI1_D3_P
+- pin: 104
+  name: CSI1_D3_N
+  kind: io
+  net: CSI1_D3_N
+- pin: 105
+  name: I2C_PM_SCL
+  kind: io
+  net: I2C_PM_SCL
+- pin: 106
+  name: I2C_PM_SDA
+  kind: io
+  net: I2C_PM_SDA
+- pin: 107
+  name: I2C_GP_SCL
+  kind: io
+  net: I2C_GP_SCL
+- pin: 108
+  name: I2C_GP_SDA
+  kind: io
+  net: I2C_GP_SDA
+- pin: 109
+  name: I2C_CAM_SCL
+  kind: io
+  net: I2C_CAM_SCL
+- pin: 110
+  name: I2C_CAM_SDA
+  kind: io
+  net: I2C_CAM_SDA
+- pin: 111
+  name: I2C_LCD_SCL
+  kind: io
+  net: I2C_LCD_SCL
+- pin: 112
+  name: I2C_LCD_SDA
+  kind: io
+  net: I2C_LCD_SDA
+- pin: 113
+  name: SMARC_113
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 114
+  name: SMARC_114
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 115
+  name: SER0_TX
+  kind: io
+  net: SER0_TX
+- pin: 116
+  name: SER0_RX
+  kind: io
+  net: SER0_RX
+- pin: 117
+  name: SER0_RTS
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 118
+  name: SER0_CTS
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 119
+  name: SMARC_119
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 120
+  name: SMARC_120
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 121
+  name: SER1_TX
+  kind: io
+  net: SER1_TX
+- pin: 122
+  name: SER1_RX
+  kind: io
+  net: SER1_RX
+- pin: 123
+  name: SER2_TX
+  kind: io
+  net: SER2_TX
+- pin: 124
+  name: SER2_RX
+  kind: io
+  net: SER2_RX
+- pin: 125
+  name: SER2_RTS
+  kind: io
+  net: SER2_RTS
+- pin: 126
+  name: SER2_CTS
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 127
+  name: SER3_TX
+  kind: io
+  net: SER3_TX
+- pin: 128
+  name: SER3_RX
+  kind: io
+  net: SER3_RX
+- pin: 129
+  name: SMARC_129
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 130
+  name: SMARC_130
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 131
+  name: CAN0_TX
+  kind: io
+  net: CAN0_TX
+- pin: 132
+  name: CAN0_RX
+  kind: io
+  net: CAN0_RX
+- pin: 133
+  name: CAN1_TX
+  kind: io
+  net: CAN1_TX
+- pin: 134
+  name: CAN1_RX
+  kind: io
+  net: CAN1_RX
+- pin: 135
+  name: SMARC_135
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 136
+  name: SMARC_136
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 137
+  name: SMARC_137
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 138
+  name: SMARC_138
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 139
+  name: SMARC_139
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 140
+  name: SMARC_140
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 141
+  name: SPI0_CS0_N
+  kind: io
+  net: SPI0_CS0_N
+- pin: 142
+  name: SPI0_CK
+  kind: io
+  net: SPI0_CK
+- pin: 143
+  name: SPI0_DIN
+  kind: io
+  net: SPI0_DIN
+- pin: 144
+  name: SPI0_DO
+  kind: io
+  net: SPI0_DO
+- pin: 145
+  name: SPI0_CS1_N
+  kind: io
+  net: SPI0_CS1_N
+- pin: 146
+  name: SMARC_146
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 147
+  name: SMARC_147
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 148
+  name: SMARC_148
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 149
+  name: SMARC_149
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 150
+  name: SMARC_150
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 151
+  name: SPI1_CS0_N
+  kind: io
+  net: SPI1_CS0_N
+- pin: 152
+  name: SPI1_CS1_N
+  kind: io
+  net: SPI1_CS1_N
+- pin: 153
+  name: SPI1_CK
+  kind: io
+  net: SPI1_CK
+- pin: 154
+  name: SPI1_IO0
+  kind: io
+  net: SPI1_IO0
+- pin: 155
+  name: SPI1_IO1
+  kind: io
+  net: SPI1_IO1
+- pin: 156
+  name: SMARC_156
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 157
+  name: SMARC_157
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 158
+  name: SMARC_158
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 159
+  name: SMARC_159
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 160
+  name: SMARC_160
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 161
+  name: I2S0_LRCK
+  kind: io
+  net: I2S0_LRCK
+- pin: 162
+  name: I2S0_SDOUT
+  kind: io
+  net: I2S0_SDOUT
+- pin: 163
+  name: I2S0_SDIN
+  kind: io
+  net: I2S0_SDIN
+- pin: 164
+  name: I2S0_CK
+  kind: io
+  net: I2S0_CK
+- pin: 165
+  name: AUDIO_MCK
+  kind: io
+  net: AUDIO_MCK
+- pin: 166
+  name: SMARC_166
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 167
+  name: SMARC_167
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 168
+  name: SMARC_168
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 169
+  name: SMARC_169
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 170
+  name: SMARC_170
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 171
+  name: SDIO_CK
+  kind: io
+  net: SDIO_CK
+- pin: 172
+  name: SDIO_CMD
+  kind: io
+  net: SDIO_CMD
+- pin: 173
+  name: SDIO_D0
+  kind: io
+  net: SDIO_D0
+- pin: 174
+  name: SDIO_D1
+  kind: io
+  net: SDIO_D1
+- pin: 175
+  name: SDIO_D2
+  kind: io
+  net: SDIO_D2
+- pin: 176
+  name: SDIO_D3
+  kind: io
+  net: SDIO_D3
+- pin: 177
+  name: SDIO_CD_N
+  kind: io
+  net: SDIO_CD#
+- pin: 178
+  name: SDIO_WP
+  kind: io
+  net: SDIO_WP
+- pin: 179
+  name: SDIO_PWR_EN
+  kind: io
+  net: SDIO_PWR_EN
+- pin: 180
+  name: SMARC_180
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 181
+  name: GPIO0
+  kind: io
+  net: LED_SYS
+- pin: 182
+  name: GPIO1
+  kind: io
+  net: CAN0_TERM
+- pin: 183
+  name: GPIO2
+  kind: io
+  net: WDT_KICK
+- pin: 184
+  name: GPIO3
+  kind: io
+  net: EXP_GPIO3
+- pin: 185
+  name: GPIO4
+  kind: io
+  net: TPM_PIRQ#
+- pin: 186
+  name: GPIO5
+  kind: io
+  net: PWM_OUT
+- pin: 187
+  name: GPIO6
+  kind: io
+  net: SW_REC#
+- pin: 188
+  name: GPIO7
+  kind: io
+  net: FIELD_IRQ_1V8
+- pin: 189
+  name: GPIO8
+  kind: io
+  net: AI_RDY_1V8
+- pin: 190
+  name: GPIO9
+  kind: io
+  net: ENC_INDEX_1V8
+- pin: 191
+  name: GPIO10
+  kind: io
+  net: SAFE_ALARM_1V8
+- pin: 192
+  name: GPIO11
+  kind: io
+  net: EXP_INT#
+- pin: 193
+  name: SMARC_193
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 194
+  name: SMARC_194
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 195
+  name: PWM_OUT
+  kind: io
+  net: PWM_OUT
+- pin: 196
+  name: SMARC_196
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 197
+  name: SMARC_197
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 198
+  name: SMARC_198
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 199
+  name: SMARC_199
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 200
+  name: SMARC_200
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 201
+  name: BOOT_SEL0_N
+  kind: io
+  net: BOOT_SEL0#
+- pin: 202
+  name: BOOT_SEL1_N
+  kind: io
+  net: BOOT_SEL1#
+- pin: 203
+  name: BOOT_SEL2_N
+  kind: io
+  net: BOOT_SEL2#
+- pin: 204
+  name: FORCE_RECOV_N
+  kind: io
+  net: FORCE_RECOV#
+- pin: 205
+  name: POWER_BTN_N
+  kind: io
+  net: POWER_BTN#
+- pin: 206
+  name: RESET_IN_N
+  kind: io
+  net: RESET_IN#
+- pin: 207
+  name: RESET_OUT_N
+  kind: io
+  net: RESET_OUT#
+- pin: 208
+  name: CARRIER_PWR_ON
+  kind: io
+  net: CARRIER_PWR_ON
+- pin: 209
+  name: WDT_TIME_OUT_N
+  kind: io
+  net: WDT_TIME_OUT#
+- pin: 210
+  name: VDD_RTC
+  kind: pwr
+  net: VDD_RTC
+- pin: 211
+  name: CARRIER_STBY_N
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 212
+  name: LCD0_BKLT_EN
+  kind: io
+  net: BL_EN
+- pin: 213
+  name: LCD0_BKLT_PWM
+  kind: io
+  net: BL_PWM
+- pin: 214
+  name: LCD0_VDD_EN
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 215
+  name: CAM_MCK
+  kind: io
+  net: CAM_MCK
+- pin: 216
+  name: CAM_PWR_N
+  kind: io
+  net: CAM_PWR_EN
+- pin: 217
+  name: CAM_RST_N
+  kind: io
+  net: CAM_RST#
+- pin: 218
+  name: SMARC_218
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 219
+  name: SMARC_219
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 220
+  name: GBE0_LINK_ACT_N
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 221
+  name: GBE0_LINK100_N
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 222
+  name: GBE0_LINK1000_N
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 223
+  name: GBE0_LED_ACT_N
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 224
+  name: GBE1_LINK_ACT_N
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 225
+  name: GBE1_LINK100_N
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 226
+  name: GBE1_LINK1000_N
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 227
+  name: GBE1_LED_ACT_N
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 228
+  name: SMARC_228
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 229
+  name: SMARC_229
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 230
+  name: SMARC_230
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 231
+  name: SMARC_231
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 232
+  name: SMARC_232
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 233
+  name: SMARC_233
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 234
+  name: SMARC_234
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 235
+  name: SMARC_235
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 236
+  name: SMARC_236
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 237
+  name: SMARC_237
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 238
+  name: SMARC_238
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 239
+  name: SMARC_239
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 240
+  name: SMARC_240
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 241
+  name: SMARC_241
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 242
+  name: SMARC_242
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 243
+  name: SMARC_243
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 244
+  name: SMARC_244
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 245
+  name: SMARC_245
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 246
+  name: SMARC_246
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 247
+  name: SMARC_247
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 248
+  name: SMARC_248
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 249
+  name: SMARC_249
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 250
+  name: SMARC_250
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 251
+  name: SMARC_251
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 252
+  name: SMARC_252
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 253
+  name: SMARC_253
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 254
+  name: SMARC_254
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 255
+  name: SMARC_255
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 256
+  name: SMARC_256
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 257
+  name: SMARC_257
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 258
+  name: SMARC_258
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 259
+  name: SMARC_259
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 260
+  name: SMARC_260
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 261
+  name: SMARC_261
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 262
+  name: SMARC_262
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 263
+  name: SMARC_263
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 264
+  name: SMARC_264
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 265
+  name: SMARC_265
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 266
+  name: SMARC_266
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 267
+  name: SMARC_267
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 268
+  name: SMARC_268
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 269
+  name: SMARC_269
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 270
+  name: SMARC_270
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 271
+  name: SMARC_271
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 272
+  name: SMARC_272
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 273
+  name: SMARC_273
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 274
+  name: SMARC_274
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 275
+  name: SMARC_275
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 276
+  name: SMARC_276
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 277
+  name: SMARC_277
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 278
+  name: SMARC_278
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 279
+  name: SMARC_279
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 280
+  name: SMARC_280
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 281
+  name: SMARC_281
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 282
+  name: SMARC_282
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 283
+  name: SMARC_283
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 284
+  name: SMARC_284
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 285
+  name: SMARC_285
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 286
+  name: SMARC_286
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 287
+  name: SMARC_287
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 288
+  name: SMARC_288
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 289
+  name: SMARC_289
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 290
+  name: SMARC_290
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 291
+  name: SMARC_291
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 292
+  name: SMARC_292
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 293
+  name: SMARC_293
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 294
+  name: SMARC_294
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 295
+  name: SMARC_295
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 296
+  name: SMARC_296
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 297
+  name: SMARC_297
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 298
+  name: SMARC_298
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 299
+  name: SMARC_299
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 300
+  name: SMARC_300
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 301
+  name: SMARC_301
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 302
+  name: SMARC_302
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 303
+  name: SMARC_303
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 304
+  name: SMARC_304
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 305
+  name: SMARC_305
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 306
+  name: SMARC_306
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 307
+  name: SMARC_307
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 308
+  name: SMARC_308
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 309
+  name: SMARC_309
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 310
+  name: SMARC_310
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 311
+  name: SMARC_311
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 312
+  name: SMARC_312
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 313
+  name: SMARC_313
+  kind: io
+  net: null
+  reason: NC on carrier rev-A
+- pin: 314
+  name: SMARC_314
+  kind: io
+  net: null
+  reason: NC on carrier rev-A

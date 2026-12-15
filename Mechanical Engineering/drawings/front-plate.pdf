@@ -1,0 +1,41 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 409 >>
+stream
+BT /F1 9 Tf 36 800 Td
+(Polaris rev-A - front-plate) Tj
+0 -12 Td
+(5052-H32 2.0 mm sheet, laser cut, clear anodise / zinc-nickel) Tj
+0 -12 Td
+(Windows from interface.yaml: ETH1/ETH2, USB-A1/A2, HDMI, LVDS, PANEL PWR, SERVICE, SD, RS-232 D-cut + 2x dia 3.1 jack holes) Tj
+0 -12 Td
+(Window size body + 2 x 0.30 mm; webs >= 1.5 mm) Tj
+0 -12 Td
+(Screen-printed legends; DE-9 jack screws 4-40 UNC; ISO 2768-mK) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000701 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+771
+%%EOF

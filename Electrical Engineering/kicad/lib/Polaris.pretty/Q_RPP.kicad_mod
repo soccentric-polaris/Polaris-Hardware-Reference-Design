@@ -1,0 +1,116 @@
+(footprint "Q_RPP"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "6079baf5-17bd-4e1e-8160-4a46a73a2a61")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "Q_RPP"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "50b0d1b2-1dc5-48fd-a7d4-a151cccddf5a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "af2b0d72-b346-46eb-93df-5bf8ba593073")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f8f29e11-b14d-4dc4-bf92-bde72fd09d7f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -2.5 -3)
+		(end 2.5 3)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "171e3f53-f784-4ca5-ad52-3d18266c81d7")
+	)
+	(fp_rect
+		(start -2.75 -3.25)
+		(end 2.75 3.25)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "936f63bf-0c99-4bff-ad87-cae7a3d2ce53")
+	)
+	(fp_rect
+		(start -2.5 -3)
+		(end 2.5 3)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "d4da5025-7cad-45bf-a7e2-d1a91278dd0d")
+	)
+	(pad "1" smd rect
+		(at -2 -1.32)
+		(size 0.7 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "086c31cc-790e-43e8-a73a-a48cfd965abf")
+	)
+	(pad "2" smd rect
+		(at 2 -1.32)
+		(size 0.7 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "fa09fa45-bca6-405e-bb6f-7fc5db11ba5a")
+	)
+	(pad "3" smd rect
+		(at 0 1.32)
+		(size 0.7 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "2bc8b9c8-7ea6-4898-b81d-eff050a9ef6c")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib/Polaris.3dshapes/Q_RPP.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

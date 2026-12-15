@@ -1,0 +1,95 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T21:20:58",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001",
+            "violations": []
+        },
+        {
+            "path": "/8.1  Power/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/df4db107-526c-5545-86e1-351e6cc433aa",
+            "violations": []
+        },
+        {
+            "path": "/8.2  SMARC/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/f39fb440-acb8-5e01-9807-cdfcf287cc28",
+            "violations": []
+        },
+        {
+            "path": "/8.3  Ethernet/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/501abec8-68b6-5f08-9902-aa5b34f89c3a",
+            "violations": []
+        },
+        {
+            "path": "/8.4  USB/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/47e9b8c4-0aca-5c0e-ba8e-252c6908edea",
+            "violations": []
+        },
+        {
+            "path": "/8.5  Display/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/24be7210-df1e-5ae5-88e8-f6b1f53157b9",
+            "violations": []
+        },
+        {
+            "path": "/8.6  Camera_Audio/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/d7cc5dab-b0e7-5934-9222-c75aa9640322",
+            "violations": []
+        },
+        {
+            "path": "/8.7  Comms/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/a73c9c6b-ecf2-5283-bf83-4bdf08e02429",
+            "violations": []
+        },
+        {
+            "path": "/8.8  Field_DIO/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/3f7cb621-e5ad-5a48-a2c6-e7a78abfa872",
+            "violations": []
+        },
+        {
+            "path": "/8.9  IO-Link/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/e80ecdbb-ae93-5b61-8db0-fcea44806cef",
+            "violations": []
+        },
+        {
+            "path": "/8.10  Safety_Monitor/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/08387f03-0eea-555b-ab26-438a5d606443",
+            "violations": []
+        },
+        {
+            "path": "/8.11  Analog_Encoder/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/22409e32-b79c-57eb-85b3-0fae700859f4",
+            "violations": []
+        },
+        {
+            "path": "/8.12  Wireless_Security_UI/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/0d8feb8a-fcfa-5831-95c0-3b01102f7169",
+            "violations": []
+        }
+    ],
+    "source": "Polaris.kicad_sch"
+}

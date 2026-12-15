@@ -1,0 +1,149 @@
+(footprint "J_SAFE"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "e73b8073-e441-41aa-b33c-38b4054fcbd4")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "J_SAFE"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "d49282d0-c9d2-47b8-820f-18682569bd5e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f7f18879-07ae-4e6b-b57c-aee6e8aec8ab")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2ebe3ebb-4c3a-4660-83ba-b6b08e2a9807")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -12.6 -6)
+		(end 12.6 6)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "8abda9de-bc47-4f97-a59e-f270395e8233")
+	)
+	(fp_rect
+		(start -12.85 -6.25)
+		(end 12.85 6.25)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "1e01d485-9d36-4765-b491-aaf5da2cc37b")
+	)
+	(fp_rect
+		(start -12.6 -6)
+		(end 12.6 6)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "27900eb4-9e05-4da4-92da-ae5c4e023944")
+	)
+	(pad "1" thru_hole rect
+		(at -8.75 0)
+		(size 1.75 1.75)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "a4df8ced-ab87-48e4-ad0b-d83751d7d07d")
+	)
+	(pad "2" thru_hole rect
+		(at -5.25 0)
+		(size 1.75 1.75)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "364a048e-05e3-4f7f-800a-de1336893340")
+	)
+	(pad "3" thru_hole rect
+		(at -1.75 0)
+		(size 1.75 1.75)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "9c1a7bd8-1cb5-4b66-b99c-63b677ef062f")
+	)
+	(pad "4" thru_hole rect
+		(at 1.75 0)
+		(size 1.75 1.75)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "301a78cc-d89b-45d5-b4af-1b7517c6b584")
+	)
+	(pad "5" thru_hole rect
+		(at 5.25 0)
+		(size 1.75 1.75)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "66229544-35a1-4f4d-bd68-48f986c93e45")
+	)
+	(pad "6" thru_hole rect
+		(at 8.75 0)
+		(size 1.75 1.75)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "f70dfada-e7f2-42f8-8752-46cc0cf3d8f9")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib/Polaris.3dshapes/J_SAFE.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

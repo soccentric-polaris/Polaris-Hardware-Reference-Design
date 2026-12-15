@@ -1,0 +1,116 @@
+(footprint "Q_OV2"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "5d582496-7e37-4a42-a84d-215badf341ad")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "Q_OV2"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "eb70832c-9f27-49fa-9b53-5cc6af76a8e8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a6687e0d-131b-4b5f-880b-cc25fb83e66d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "982579b6-6eaf-45f7-ba76-48f46a4b3e41")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.55 -2.5)
+		(end 1.55 2.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "d83dc6f3-bd40-4ce7-81bd-624f979d290d")
+	)
+	(fp_rect
+		(start -1.8 -2.75)
+		(end 1.8 2.75)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "8769a167-0d5e-4d8b-a833-5cd0002cf0f3")
+	)
+	(fp_rect
+		(start -1.55 -2.5)
+		(end 1.55 2.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "00d87652-ccf9-4392-b4a1-4756f13b9be4")
+	)
+	(pad "1" smd rect
+		(at -1.05 -1.1)
+		(size 0.7 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "fcc1b5e4-72b0-47b3-8f41-142cf9adbe87")
+	)
+	(pad "2" smd rect
+		(at 1.05 -1.1)
+		(size 0.7 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "d53c1c65-136a-45d2-9300-c59f0f3b6adb")
+	)
+	(pad "3" smd rect
+		(at 0 1.1)
+		(size 0.7 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "01550c4d-96c9-4606-aa9d-b3a64982e50f")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib/Polaris.3dshapes/Q_OV2.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

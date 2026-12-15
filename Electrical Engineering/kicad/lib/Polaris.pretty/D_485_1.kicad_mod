@@ -1,0 +1,116 @@
+(footprint "D_485_1"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "440bbe33-6ec3-40dc-97dd-3331e2a391ab")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "D_485_1"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "cdf7e647-9dd7-42c7-a8ae-ba711de14f76")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "126a1dd5-c7a8-4c2c-a0b1-180fdde5acd4")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fc4ba759-e36c-4507-a97f-7e9abc84dfa5")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.55 -2.5)
+		(end 1.55 2.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "083cdbf5-7f05-4e8a-a150-af15e211c86c")
+	)
+	(fp_rect
+		(start -1.8 -2.75)
+		(end 1.8 2.75)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "2d14e768-4936-4895-89b2-8b573e50b7b9")
+	)
+	(fp_rect
+		(start -1.55 -2.5)
+		(end 1.55 2.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "d12df66d-8f2b-49c5-804b-10ea2cebb9a3")
+	)
+	(pad "1" smd rect
+		(at -1.05 -1.1)
+		(size 0.7 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "d26584ff-66c4-4f4e-b046-fb55dd904adb")
+	)
+	(pad "2" smd rect
+		(at 1.05 -1.1)
+		(size 0.7 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "4cd2d45b-1acb-4a63-83a1-babc1820341f")
+	)
+	(pad "3" smd rect
+		(at 0 1.1)
+		(size 0.7 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "c265fd72-39e6-4830-aba0-c933f500a009")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib/Polaris.3dshapes/D_485_1.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

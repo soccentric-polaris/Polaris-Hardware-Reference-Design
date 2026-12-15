@@ -1,0 +1,132 @@
+MPN,Manufacturer,Alt MPN,Description
+GRM155R71C104KA88D,Murata,,10nF C
+EEE-FR1H102,Panasonic,,"Hold-up capacitor 1000 uF 50 V, 10 ms at 18 V"
+GRM31CR61H106KA12L,Murata,,10uF C
+GRM31CR61C226KE15L,Murata,,22uF C
+GRM155R61C105KA12D,Murata,,1uF C
+CPH3225A,Seiko,,VDD_RTC supercap 0.1 F
+SMBJ33A,Littelfuse,,Input TVS 33 V standoff
+TPD4E02B04DQAR,TI,,GbE MDI ESD
+TPD4E05U06DQAR,TI,,Service USB-C ESD
+SMBJ5.0A,Littelfuse,,HDMI 5 V protection
+TPD12S016PWR,TI,,HDMI ESD protection
+ESD2CAN24-Q1,TI,,CAN ESD protection
+SM712-01HTG,Littelfuse,,RS-485 ESD/surge protection
+SMBJ33CA,Littelfuse,,IO-Link C/Q TVS per port
+SMAJ15CA,Littelfuse,,AI input TVS
+1812L110/33DR,Littelfuse,,Panel supply PTC 1.1 A hold
+0451006.MRL,Littelfuse,,24V_IO 6.3 A time-lag fuse
+"Phoenix Contact MSTBA 2,5/3-G-5,08",Phoenix Contact,,"24 V DC logic power input 18-32 V, 3-pos 5.08 mm"
+Foxconn AS0B821-S78B,Foxconn,Yamaichi CN113-314-2001,"SMARC 2.1.1 314-pin MXM 3.0 edge connector, 5.0 mm stack"
+7499111447,Wurth Elektronik,,"GbE MDI RJ45 magjack 1:1, 4 LEDs"
+USB4105-GF-A,GCT,,"Service USB-C 2.0 UFP receptacle, CC1/CC2 Rd 5.1 kOhm"
+FTSH-105-01-L-DV-K,Samtec,,"2x5 1.27 mm Arm Cortex JTAG bridge header, factory cable to module"
+61400826021,Wurth Elektronik,,Dual stacked USB-A 2.0 (hub ports 1-2)
+614004134726,Wurth Elektronik,,Single USB-A 2.0 (hub port 3)
+104031-0811,Molex,,microSD push-push socket on SMARC SDIO (4-bit)
+685119134923,Wurth Elektronik,,HDMI-A receptacle from ADV7535
+DF19G-30S-1H(55),Hirose,,"Display signal harness: dual-link LVDS + USB touch, 30-pos"
+43045-0412,Molex,,Panel power harness 4-pos Micro-Fit 3.0
+FH12-22S-0.5SH(55),Hirose,,22-pin 0.5 mm FPC CSI-2 camera connector
+61200621621,Wurth Elektronik,,Internal 2x3 audio header (DV-2)
+"Phoenix Contact MCDN 1,5/6-G1-3,5",Phoenix Contact,,Isolated comms rear terminal: CAN-FD 1-2 / RS-485 1-2
+L717SDE09PA4CH4F,Amphenol,,"RS-232 DE-9 male DTE right-angle, metal shell"
+"Phoenix Contact MCDN 1,5/10-G1-3,5",Phoenix Contact,,Rear double-level terminal: DI 1-8 + DO 1-8 / 24 V I/O supply
+"Phoenix Contact MC 1,5/6-G-3,5",Phoenix Contact,,Safety monitor terminal: 2-ch diagnostic only
+2199230-4,TE Connectivity,,"M.2 B-key 3042 connector (LTE, USB 2.0)"
+104224-0820,Molex,,nano-SIM push-push for M.2 LTE
+FTSH-110-01-L-DV-K,Samtec,,"2x10 1.27 mm internal expansion header, 3.3 V levels"
+61201021621,Wurth Elektronik,,2x5 2.54 mm drive-interface header (DV-3)
+XAL5030-682MEB,Coilcraft,,VDD_IN buck 6.8 uH inductor
+XGL6060-472MEC,Coilcraft,,+5V_CAR buck 4.7 uH inductor
+XFL4020-472MEC,Coilcraft,,+3V3 4.7 uH inductor
+XAL5030-104ME,Coilcraft,,Field 3.3 V buck 100 uH inductor
+XFL4020-222MEB,Coilcraft,,M.2 buck 2.2 uH inductor
+150060VS75000,Wurth Elektronik,,green 0603 LED
+150060BS75000,Wurth Elektronik,,blue 0603 LED
+150060RS75000,Wurth Elektronik,,red 0603 LED
+9774050243,Wurth Elektronik,,SMARC module standoff M2.5 x 5.0 SMD
+9774025151,Wurth Elektronik,,M.2 3042 card standoff M2
+BSC093N06LS5,Infineon,,N-FET 60 V 9.3 mOhm reverse polarity block
+IPD90P04P4-05,Infineon,,24V_IO reverse-polarity P-FET
+2N7002DW,Nexperia,,Open-drain service override FET
+DMG1012T,Diodes,,Low-Vth LED_SYS driver
+RC0402FR-07100KL,Yageo,,100k R
+RC0402FR-073K9L,Yageo,,3k9 R
+RC0402FR-0715KL,Yageo,,15k R
+RC0402FR-0724K9L,Yageo,,24k9 R
+RC0402FR-0722K1L,Yageo,,22k1 R
+RC0402FR-071KL,Yageo,,"1k R,VDD_RTC charge resistor"
+RC0402FR-0710KL,Yageo,,"10k R,EEPROM WP strap pull-down"
+RC0402FR-0759KL,Yageo,,59k0 R
+RC0402FR-071ML,Yageo,,1M R
+RC0402FR-0768RL,Yageo,,68R R
+RC0402FR-075K1L,Yageo,,5k1 R
+RC0402FR-0712KL,Yageo,,12k0 R
+RC0402FR-0722KL,Yageo,,22k R
+RC0402FR-072K2L,Yageo,,2k2 R
+RC0402FR-0760RL,Yageo,,60R R
+RC0402FR-07120RL,Yageo,,120R R
+RC0402FR-07680RL,Yageo,,680R R
+RC0402FR-0732K4L,Yageo,,32k4 R
+PTS645SM43SMTR92 LFS,C&K,,"Tactile button, open-drain to GND"
+219-4MST,CTS,,"4-position DIP to GND: BOOT_SEL0-2#, FORCE_RECOV#"
+TP-1.0,PCB pad,,Test point 24V
+LM74700QDBVRQ1,TI,,"Ideal diode controller, reverse polarity / reverse current block"
+TPS16630RGER,TI,,"60 V eFuse: OVP 35 V, ILIM 3.0 A, dV/dt 0.3 V/ms"
+LMR33640ADDAR,TI,,5 V 4 A synchronous buck for SMARC VDD_IN
+LM61460AASRJRR,TI,,5 V 6 A synchronous buck for carrier +5V_CAR
+TPS62827DMQR,TI,,3.3 V 4 A buck gated by CARRIER_PWR_ON
+TLV75518PDBVR,TI,,1.8 V 0.5 A LDO
+TLV75512PDBVR,TI,,1.2 V 0.5 A LDO
+TLV75533PDBVR,TI,,3.3 V 0.5 A service LDO
+LM5017MRX,TI,,Field-side 3.3 V buck from 24V_IO
+24AA32AFT-I/OT,Microchip,,"Carrier ID EEPROM 32 kbit, I2C_PM 0x57, 1.8 V module domain"
+TPS3431SDRBR,TI,,"Window watchdog supervisor, WDI=GPIO2, EN from U_EXP2 P06"
+SN74LVC1G07DBVR,TI,,Open-drain buffer for SMARC WDT_TIME_OUT#
+SN74AXC1T45DBVR,TI,,RESET_OUT# 1.8 to 3.3 V level shifter
+SN74LVC1G08DBVR,TI,,Reset AND power-good fan-out
+USB2422T-I/MJ,Microchip,,"2-port USB 2.0 hub, cable-powered from J_SVC"
+FT4232HQ-REEL,FTDI,,"Quad USB-UART/MPSSE bridge, cable-powered"
+93LC56B-I/SN,Microchip,,FT4232H configuration EEPROM Polaris-SVC
+SN74AXC4T774RSVR,TI,,Ioff level translator FT ch A/B <-> SER3/SER1
+USB2517I-JZX,Microchip,,"7-port USB 2.0 hub, industrial"
+TPS22917DBVR,TI,,microSD power switch
+TPS2052BDR,TI,,USB-A VBUS power switch 0.5 A/port
+TPS2051BDBVR,TI,,USB-A VBUS power switch 0.5 A/port
+FT231XQ-R,FTDI,,USB-UART for RS-485 #2 on hub port 7
+PI3WVR648GEEX,Diodes,,4-lane MIPI D-PHY 2:1 switch (single-source exception DV-6)
+SN65DSI84ZQER,TI,,DSI-to-dual-link LVDS bridge
+ADV7535,ADI,,DSI-to-HDMI-A bridge
+TPS2553DBVR,TI,,HDMI 5 V load switch
+PCA9306DCUR,TI,,I2C_CAM 1.8 V to 3.3 V level translator
+TLV320AIC3104IRHBR,TI,,"Stereo audio codec, IOVDD 1.8 V"
+ISOW1044DFMR,TI,,Isolated CAN-FD transceiver with isolated DC-DC #1
+ADM2587EBRWZ,ADI,,Isolated RS-485 transceiver with integrated DC-DC
+SN74LVC1G04DBVR,TI,,RS-485 #1 DE inverter from RTS#
+TRS3253EIRSMR,TI,,"3TX/5RX RS-232 transceiver, VL 1.8 V"
+ISO7760DWR,TI,,6-channel field SPI forward isolator
+ISO7730DWR,TI,,3-channel field return isolator (mounted reversed)
+SN74LVC1G125DBVR,TI,,Field MISO tri-state gate OE# = CS_FIELD
+SN74LVC1G139DCUR,TI,,SPI1 CS1 decoder AD4111 / LS7366R
+SN74LVC138APWR,TI,,Field-side 3-to-8 CS decoder
+MAX22190ATJ+,ADI,,8-channel isolated digital input serializer (Type 1/3)
+MAX14912AFM+,ADI,,"8-channel 24 V high-side switch, 0.5 A per channel"
+MAX14819AATM+,ADI,,Dual IO-Link class-A master transceiver
+ISO1212DBQR,TI,,"Dual 24 V isolated digital input, diagnostic safety monitor"
+TPS1H000AQPWPRQ1,TI,,Safety test-pulse high-side switch #1
+AD4111BCPZ,ADI,,"24-bit sigma-delta ADC, 4x 0-20 mA + 4x +-10 V"
+LS7366R-TS,LSI,,"32-bit quadrature counter, SPI1 CS1"
+AM26LV32EIDR,TI,,RS-422 quad differential line receiver
+TCA6416ARTWR,TI,,"16-bit I2C GPIO expander 0x20, VCCI 1.8 V / VCCP 3.3 V"
+TCA6424ARGJR,TI,,"24-bit I2C GPIO expander 0x22, 1.8 V"
+TMP1075DR,TI,,"Carrier temperature sensor 0x48, 1.8 V"
+SLB9672VU20FW1512XTMA1,Infineon,,"TPM 2.0 on SPI0 CS1, 1.8 V"
+TPS62133RGTR,TI,,M.2 3.3 V 3 A buck
+SX-USBAC,Silex Technology,,"USB Wi-Fi 5 / BT module, 2x U.FL to ANT1/ANT2"
+SN74LVC2T45DCUR,TI,,J_GATE PWM/DIR level translator 1.8 V -> 5 V
+SN74LVC1T45DBVR,TI,,J_GATE EN 1.8 V to 5 V translator
+ABM8G-24.000MHZ-4Y-T3,Abracon,,24 MHz hub crystal
+ABM8G-12.000MHZ-4Y-T3,Abracon,,12 MHz FT4232H crystal
+ABM8G-14.7456MHZ-4Y-T3,Abracon,,14.7456 MHz IO-Link crystal
+ABM8G-40.000MHZ-4Y-T3,Abracon,,40 MHz counter crystal

@@ -1,0 +1,51 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 967 >>
+stream
+BT /F1 9 Tf 36 800 Td
+(Polaris rev-A assembly instructions) Tj
+0 -12 Td
+(1. Press PEM SO-M3-6 standoffs into Body at H1-H6; fit earth stud in RearPlate.) Tj
+0 -12 Td
+(2. Place real PCB on 6 standoffs, H1-H4 on GND_CHASSIS pads; fit 6x M3x8 A2 + washers, torque 0.6 N m.) Tj
+0 -12 Td
+(3. Fit SMARC module onto J_SMARC and 4x M2.5 standoffs; torque M2.5 0.4 N m.) Tj
+0 -12 Td
+(4. Place 2.0 mm gap pad on spreader; lower Lid with boss onto pad \(30 % nominal strain\).) Tj
+0 -12 Td
+(5. Fit FrontPlate and RearPlate with 8x M3 self-tapping screws; check webs and legends.) Tj
+0 -12 Td
+(6. Fit light pipes, hatch cover with 4x M2.5x6 captive screws torque 0.4 N m.) Tj
+0 -12 Td
+(7. Fit antenna bulkheads \(FULL\) or blank plugs \(STD\); fit terminal plugs and mating plugs.) Tj
+0 -12 Td
+(8. Apply rating label 55 x 22 and hatch label 46 x 20; inspect IP20 with plugs/hatch fitted.) Tj
+0 -12 Td
+(9. Optional: fit 2x TS35 DIN clips to base with 4x M4, torque 1.5 N m.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001259 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+1329
+%%EOF

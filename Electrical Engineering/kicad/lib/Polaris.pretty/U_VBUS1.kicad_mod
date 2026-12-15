@@ -1,0 +1,137 @@
+(footprint "U_VBUS1"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "e99ae1ce-5243-46c8-a762-bcda5aaeb87e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "U_VBUS1"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "d657ebe8-6c3c-42ee-ad4b-1f6c60521c7e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "739f9ac5-78ba-46ee-8af6-111cd077d572")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "aef5af53-bfb1-454a-8c85-7f72a59cb96c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.825 -2.5)
+		(end 1.825 2.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "9745aba4-bcc4-46ec-86b5-7786bfba1737")
+	)
+	(fp_rect
+		(start -2.075 -2.75)
+		(end 2.075 2.75)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "59c8300e-c9c1-4564-8a93-7ac5b5ccde36")
+	)
+	(fp_rect
+		(start -1.825 -2.5)
+		(end 1.825 2.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "813a59b1-2332-4407-b8a1-667c2893208d")
+	)
+	(pad "1" smd rect
+		(at -1.325 -1.1)
+		(size 0.6625 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "6931478a-0014-42bc-ac9a-1956f0391c79")
+	)
+	(pad "2" smd rect
+		(at 0 -1.1)
+		(size 0.6625 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "5dde6cb0-2146-4458-a1cc-7f7b4a9d72bb")
+	)
+	(pad "3" smd rect
+		(at 1.325 -1.1)
+		(size 0.6625 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "789a56f9-2123-4287-8ed6-621b8db82f58")
+	)
+	(pad "4" smd rect
+		(at -1.325 1.1)
+		(size 0.6625 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "f0e7274b-5f14-4339-8ec3-41f0558a5ce1")
+	)
+	(pad "5" smd rect
+		(at 0 1.1)
+		(size 0.6625 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "ebebc79c-e164-4984-9926-f27af7bf360f")
+	)
+	(pad "6" smd rect
+		(at 1.325 1.1)
+		(size 0.6625 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "f7be17cf-7feb-4221-b7af-3defbbf96dca")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib/Polaris.3dshapes/U_VBUS1.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

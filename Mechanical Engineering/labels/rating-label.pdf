@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 441 >>
+stream
+BT /F1 9 Tf 36 800 Td
+(Polaris rev-A  Cabinet Machine Controller) Tj
+0 -12 Td
+(LOGIC 18–32 V ⎓ 2.2 A / I/O 24 V ⎓ 5 A; −25…+50 °C \(+60 °C derated\); IP20 with all plugs and the hatch cover fitted) Tj
+0 -12 Td
+(Module: RZ/G2L SMARC 2.1.1, -40..85 C vendor rating) Tj
+0 -12 Td
+(SELV/PELV only. IP20 with plugs and hatch cover fitted.) Tj
+0 -12 Td
+(CE  UKCA  FCC  WEEE  RoHS) Tj
+0 -12 Td
+(Serial / MAC QR: __________________) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000733 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+803
+%%EOF

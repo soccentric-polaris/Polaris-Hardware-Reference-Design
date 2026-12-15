@@ -1,0 +1,45 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 514 >>
+stream
+BT /F1 9 Tf 36 800 Td
+(Polaris rev-A - lid) Tj
+0 -12 Td
+(6063 extrusion or ADC12 die-cast, lid plate 3.0 mm, 15.0 mm fins) Tj
+0 -12 Td
+(Fin height 15.0, thickness 2.0, pitch 6.0, x 66.0..156.0 along Y) Tj
+0 -12 Td
+(Boss x 72..150, y 46..84, height 8.4 +-0.05, flatness 0.05) Tj
+0 -12 Td
+(Service hatch 50 x 24 \(x14..64, y24..48\) + 4 tapped M2.5 bosses 5.0 deep) Tj
+0 -12 Td
+(8 light-pipe holes dia 2.1; 4 antenna holes dia 6.4; label recess) Tj
+0 -12 Td
+(Clear anodise; mask boss contact face; ISO 2768-mK) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000806 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+876
+%%EOF

@@ -1,0 +1,18 @@
+part,qty,material_or_mpn,finish,model_label
+body,1,"6063-T5 aluminium extrusion, CNC, clear anodise 10 um",Clear anodise; mask H1-H4 and end strips,Body
+lid,1,"6063 extrusion / ADC12 die-cast, 15 mm fins, boss",Clear anodise; mask boss contact,Lid
+front-plate,1,"5052-H32 2.0 mm sheet, laser",Clear anodise or zinc-nickel; legends,FrontPlate
+rear-plate,1,"5052-H32 2.0 mm sheet, laser",Clear anodise or zinc-nickel; legends,RearPlate
+hatch-cover,1,5052-H32 1.5 mm sheet,Clear anodise; inner label,HatchCover
+light-pipes,8,Clear PC rod dia 2.0 mm,Polished ends,LightPipes
+pem-standoff-m3,6,PEM SO-M3-6 press-in standoff,-,Purchased
+screw-M3x8,6,M3x8 ISO 14580 A2 Torx + serrated washer,-,Purchased
+screw-M2.5x6,4,M2.5x6 ISO 14580 A2 captive,-,Purchased
+gap-pad,1,"Soft gap pad 78 x 38 x 2.0 mm, >= 3 W/mK",-,Purchased
+antenna-bulkhead,4,"RP-SMA x2, SMA x2 (FULL) / blank plugs (STD)",-,Purchased
+earth-stud,1,M4 earth stud PEM FHS-M4-10 + nut/washer,-,Purchased
+terminal-plug-set,1,Phoenix MCDN/MC/MSTBA plug set + blanking plugs,-,Purchased
+front-mating-plugs,1,"RJ45 x2, USB-A/C, HDMI, DE-9, Micro-Fit, DF19",-,Purchased
+din-clip-ts35,2,"Steel TS35 DIN clip, rated >= 2.5 kg",-,Purchased
+rating-label,1,3M 7871 55 x 22 mm,Matte,Purchased
+hatch-label,1,3M 7871 46 x 20 mm,Matte,Purchased

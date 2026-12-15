@@ -1,0 +1,30 @@
+Polaris rev-A enclosure fit check
+PCB STEP: /work/build/3d/Polaris.step
+PCB STEP sha256: 6154977c2c923c9796a4579c79a9d25ccf838dca575f6a3d20b384aa810b00d5
+Model: /work/build/enclosure/Polaris-Enclosure.FCStd
+
+[PASS] 01 Envelope matches YAML 200 x 146 x 50.6 (224 over flanges)
+      main X -5.00..195.00, Y -3.00..143.00, Z -9.00..41.60, flange X 224.00
+[PASS] 02 Real PCB STEP imported and placed at PCB datum
+      step=Polaris.step sha256=6154977c2c923c97 bbox=(0.0..190.0, -3.0..141.0, 0.0..21.6) datum z=0.0
+[PASS] 03 Board on 6 standoffs, module stack 5.0 mm and pad strain windows
+      standoff gap 0.000 mm; nominal strain 30.0 %; RSS 16.5..43.5 % (15..50); linear 7.5..52.5 % (7.5..60)
+[PASS] 04 Zero interference PCB / module / thermal pad / purchased vs housing
+      common-volume failures={}
+[PASS] 05 All front/rear windows from YAML, webs >= 1.5 mm, opening tops clear
+      10 front + 6 rear windows; min web 1.50 mm >= 1.5; opening top rule <= lid_in-1.0: True
+[PASS] 06 Light pipes aligned, hatch access + SIM travel, antennas positioned
+      8 light pipes, 6 hatch items, SIM travel {'dir': '-Y', 'd': 3.0}, 4 antennas; LEDs outside fin block=True
+[PASS] 07 Masked bonding faces H1-H4 + end strips, earth stud, H5/H6 not masked
+      masked=['Mask_H1', 'Mask_H2', 'Mask_H3', 'Mask_H4', 'Mask_EndFront', 'Mask_EndRear']; earth stud yes; H5/H6 masked=False
+[PASS] 08 Screw engagement >= 1.5 x D (board M3, hatch M2.5)
+      board engagement 5.8 >= 4.5; hatch engagement 4.0 >= 3.8
+[PASS] 09 Module on 5.0 mm stack, spreader/boss stack and pad_gap = 1.4 mm
+      stack 5.0 mm, boss_h 8.40 mm, pad_gap 1.40 mm
+[PASS] 10 Rating label 55 x 22, hatch/rear/front legends and IP20 statement
+      rating + IP20 + -25..+50/+60 + diagnostic-only + eMMC boot 110 present
+[PASS] 11 STD/FULL FCStd, assembly STEP and per-part STEP hashes written
+      board sha256 6154977c2c923c97; 6 part STEPs; FCStd STD+FULL present=True
+
+Result: 11/11 PASS
+11/11

@@ -1,0 +1,11 @@
+(version 1)
+# Polaris rev-A custom rules: isolation-domain copper clearance rules.
+# Functional isolation barriers (field 0V_IO and isolated comms GND_ISO) are
+# additionally enforced by the placement keep-outs and the 2.0 mm copper-free
+# rule areas in gen_pcb.py.  FE (chassis) is excluded from the barrier rule.
+(rule "barrier_iso_field"
+  (constraint clearance (min 0.127mm))
+  (condition "(A.NetClass == 'ISO_FIELD' && B.NetClass != 'ISO_FIELD' && B.NetName != 'unconnected-*' && B.NetName != 'FE') || (B.NetClass == 'ISO_FIELD' && A.NetClass != 'ISO_FIELD' && A.NetName != 'unconnected-*' && A.NetName != 'FE')"))
+(rule "barrier_iso_comms"
+  (constraint clearance (min 0.127mm))
+  (condition "(A.NetClass == 'ISO_COMMS' && B.NetClass != 'ISO_COMMS' && B.NetName != 'unconnected-*' && B.NetName != 'FE') || (B.NetClass == 'ISO_COMMS' && A.NetClass != 'ISO_COMMS' && A.NetName != 'unconnected-*' && A.NetName != 'FE')"))
