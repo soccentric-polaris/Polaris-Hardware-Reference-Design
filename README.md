@@ -1,8 +1,8 @@
-# Polaris-Hardware-Reference-Design (rev-A)
+# Polaris-Hardware-Reference-Design
 
-Generated output. Do not edit by hand; regenerate from the SoCcentric generator.
+Polaris rev-A: RZ/G2L SMARC 2.1 carrier and DIN-rail aluminium enclosure.
 
-- `Electrical Engineering/` KiCad project, fabrication files, BOM, assembly, reports, manufacturing zip
-- `Mechanical Engineering/` FreeCAD model, STEP/STL, drawings, labels, fit check, enclosure zip
+![Polaris PCB, 3D view](Electrical%20Engineering/images/Polaris-pcb.png)
 
-`interface.yaml` is the shared EE/ME contract; both copies are identical.
+- [Electrical Engineering](Electrical%20Engineering/)
+- [Mechanical Engineering](Mechanical%20Engineering/)

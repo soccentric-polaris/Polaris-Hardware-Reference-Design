@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "ca168cc4-8743-49c5-a0ec-4f6de5d95eb8")
+		(uuid "ce69b75b-2e66-4d6e-819b-dba0bbbcf78a")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "U_WIFI"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "76d191ce-3c5a-4a51-85ef-3199604fae00")
+		(uuid "e6ef0a0e-4670-4ec2-86e8-1a64fd91d45f")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "4adfdd31-17d0-499a-a118-8576dd313e08")
+		(uuid "7714a9ab-12c0-46f1-ac4a-d754e18b16ca")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "7fff9fab-8490-4dc2-a2ab-1ea2f478e714")
+		(uuid "045d0d66-9a81-47b3-afcd-42534e86f799")
 		(effects
 			(font
 				(size 1.27 1.27)

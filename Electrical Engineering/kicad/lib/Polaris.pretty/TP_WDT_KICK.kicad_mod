@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "30df24c8-cfba-4680-88e6-5b4d54219b26")
+		(uuid "5afd1d17-fa86-4782-94fe-b56f9cb48239")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "TP_WDT_KICK"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "28c487fc-4c5d-4e1c-8ba6-dba50f60aab3")
+		(uuid "ff82daf9-d2c6-4afa-8876-7691544e9e99")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "250c161e-8906-437f-a1e0-bf9f11ddd6f2")
+		(uuid "8a5f2ad8-8c36-4d8e-9e18-5d010e06c5ed")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "ec55e79f-6387-462a-bec8-7b304f29d03e")
+		(uuid "ddd0dd36-98b7-48d7-a6a2-0240bb1c7b0b")
 		(effects
 			(font
 				(size 1.27 1.27)

@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "0a25f9c5-24e0-4970-823e-2dfecd7640ef")
+		(uuid "20852ebb-8a8e-4318-a62a-ee5a134d1318")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "U_I2CCAM"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "66a4c673-353e-427a-b200-186737acc2bb")
+		(uuid "396c10cf-e99f-4c01-a9fb-dfa7ab0d7647")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "fb21a7f3-667f-432a-bab7-54bd12a6c581")
+		(uuid "b56871c4-9d0f-4662-9cd8-1c9b3e18d10e")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "2831b80e-f627-458f-a78b-2f933b48fc7e")
+		(uuid "e4a82907-530e-4ec6-be11-a9ad1b4009f8")
 		(effects
 			(font
 				(size 1.27 1.27)

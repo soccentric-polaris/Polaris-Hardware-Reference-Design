@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "df71619a-a268-41da-a8e7-b2bd32a743e4")
+		(uuid "85077981-d1c1-4c1c-91f5-eda8a07e06cc")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "J_HDMI"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "216e232c-e16e-4a92-be17-c3739da34a8e")
+		(uuid "6733f5b5-5fb1-4a83-b1c3-4b689eab50dd")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "dd783aab-b152-427b-ac91-1235c3d8d899")
+		(uuid "4161e856-f577-4192-9cf0-9ab8a6f3ff3f")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "1115cae2-81e6-42bc-afa4-0b271efea236")
+		(uuid "973afe8a-38c3-44ad-b8ed-046c69718bf6")
 		(effects
 			(font
 				(size 1.27 1.27)

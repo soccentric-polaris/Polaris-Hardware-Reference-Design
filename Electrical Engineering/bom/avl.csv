@@ -5,6 +5,9 @@ GRM31CR61H106KA12L,Murata,,10uF C
 GRM31CR61C226KE15L,Murata,,22uF C
 GRM155R61C105KA12D,Murata,,1uF C
 CPH3225A,Seiko,,VDD_RTC supercap 0.1 F
+GRM155R71E104KE14D,Murata,,"Local decoupling for U_3V3 on +5V_CAR,Local decoupling for U_4851 on +5V_ISO,Local decoupling for U_4852 on +5V_ISO,Local decoupling for U_5VC on +5V_CAR,Local decoupling for U_CAN1 on +5V_ISO,Local decoupling for U_CAN2 on +5V_ISO,Local decoupling for U_ENC5V on +5V_CAR,Local decoupling for U_LSG1 on +5V_CAR,Local decoupling for U_LSG2 on +5V_CAR,Local decoupling for U_VBUS1 on +5V_CAR,Local decoupling for U_VBUS1B on +5V_CAR,Local decoupling for U_VBUS2 on +5V_CAR,Local decoupling for U_WIFI on +5V_CAR"
+GRM155R71H104KE14D,Murata,,"Local decoupling for U_FLD3V3 on 24V_IO_F,Local decoupling for U_SAFE on 24V_IO_F,Local decoupling for U_TP on 24V_IO_F,Local decoupling for U_TP2 on 24V_IO_F"
+GRM31CR71E106KA12L,Murata,,10uF C
 SMBJ33A,Littelfuse,,Input TVS 33 V standoff
 TPD4E02B04DQAR,TI,,GbE MDI ESD
 TPD4E05U06DQAR,TI,,Service USB-C ESD
@@ -69,6 +72,7 @@ RC0402FR-0760RL,Yageo,,60R R
 RC0402FR-07120RL,Yageo,,120R R
 RC0402FR-07680RL,Yageo,,680R R
 RC0402FR-0732K4L,Yageo,,32k4 R
+RC0402FR-074K7L,Yageo,,4k7 R
 PTS645SM43SMTR92 LFS,C&K,,"Tactile button, open-drain to GND"
 219-4MST,CTS,,"4-position DIP to GND: BOOT_SEL0-2#, FORCE_RECOV#"
 TP-1.0,PCB pad,,Test point 24V

@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "585b2949-27d6-460f-807b-ae8e3d049de1")
+		(uuid "be5dd99c-8efc-496e-a0fc-29b99261bbd2")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "TP_5V_CAR"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "4e254487-9c9c-482b-afe6-a9144f5fb3a3")
+		(uuid "121c1902-50d5-400e-b109-568841cc5a7c")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "4aa0c012-c814-40d2-aa12-ad0018a355dd")
+		(uuid "aa76be16-6405-48ff-a68b-df97d2a73174")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "444a9989-706e-40bc-9273-0671a649cdb0")
+		(uuid "6d6d1bd8-59db-47dc-87db-7259317ded40")
 		(effects
 			(font
 				(size 1.27 1.27)
