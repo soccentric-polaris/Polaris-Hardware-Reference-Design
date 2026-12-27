@@ -18,4 +18,4 @@ More detail: [docs/overview.md](docs/overview.md).
 
 ## License
 
-CERN-OHL-P-2.0. See [LICENSE](LICENSE).
+Dual licensed: CERN-OHL-P-2.0 ([LICENSE](LICENSE)) or a [proprietary license](LICENSE-PROPRIETARY.md). Third-party code keeps its own license.
